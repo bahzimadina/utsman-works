@@ -3,16 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Utsman — Asisten AI untuk Pekerjaan Kantor, Pribadi, dan Organisasi</title>
-<meta name="description" content="Utsman adalah asisten AI yang membantu pekerjaan kantor, kebutuhan pribadi, dan urusan organisasi: mencatat, menyusun laporan, mengingatkan jadwal. Segera hadir.">
+<title data-i18n="meta.title">Utsman Agent: Rekam Medis Terisi Lewat Suara</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="Utsman adalah asisten suara di meja praktik. Ia mengubah dikte dokter menjadi catatan SOAP dan kode ICD-10, meneruskan tindakan dan resep ke kasir serta apotek, lalu mengirim aturan minum obat ke WhatsApp pasien. Aplikasi RME lama tetap dipakai.">
 <link rel="canonical" href="https://utsman.works/">
 <link rel="alternate" hreflang="id" href="https://utsman.works/">
 <link rel="alternate" hreflang="en" href="https://utsman.works/?lang=en">
-<link rel="alternate" hreflang="su" href="https://utsman.works/?lang=su">
 <link rel="alternate" hreflang="x-default" href="https://utsman.works/">
-<meta name="theme-color" content="#101c33">
+<meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0A09" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta name="author" content="Utsman">
 <meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Pilih bahasa sedini mungkin agar teks tidak berkedip -->
+<script>
+(function () {
+  var l = null;
+  try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('utsman-lang'); } catch (e) {}
+  if (l === 'en') document.documentElement.setAttribute('lang', 'en');
+})();
+</script>
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BTLVPZ0HXY"></script>
@@ -20,35 +30,32 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-BTLVPZ0HXY');
 </script>
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Utsman">
+<meta property="og:site_name" content="Utsman Agent">
 <meta property="og:locale" content="id_ID">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:locale:alternate" content="su_ID">
 <meta property="og:url" content="https://utsman.works/">
-<meta property="og:title" content="Utsman — Asisten AI untuk Pekerjaan Kantor, Pribadi, dan Organisasi">
-<meta property="og:description" content="Mencatat, menyusun laporan, mengingatkan jadwal, dan menyelesaikan pekerjaan kecil yang menumpuk — untuk kantor, pribadi, dan organisasi.">
-<meta property="og:image" content="https://utsman.works/assets/og-image.png">
+<meta property="og:title" content="Utsman Agent: Rekam Medis Terisi Lewat Suara">
+<meta property="og:description" content="Dokter cukup bicara. Catatan SOAP, nota kasir, resep apotek, dan pesan WhatsApp pasien tersusun dari satu kali dikte.">
+<meta property="og:image" content="https://utsman.works/assets/og-image.png?v=20261201-4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Utsman — asisten AI untuk pekerjaan sehari-hari">
-
-<!-- Twitter -->
+<meta property="og:image:alt" content="Utsman Agent, asisten suara untuk ruang praktik klinik dan apotek">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Utsman — Asisten AI untuk Pekerjaan Kantor, Pribadi, dan Organisasi">
-<meta name="twitter:description" content="Mencatat, menyusun laporan, mengingatkan jadwal — untuk kantor, pribadi, dan organisasi.">
-<meta name="twitter:image" content="https://utsman.works/assets/og-image.png">
+<meta name="twitter:title" content="Utsman Agent: Rekam Medis Terisi Lewat Suara">
+<meta name="twitter:description" content="Dokter cukup bicara. Catatan SOAP, nota kasir, resep apotek, dan pesan WhatsApp pasien tersusun dari satu kali dikte.">
+<meta name="twitter:image" content="https://utsman.works/assets/og-image.png?v=20261201-4">
 
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/favicon.svg">
-<link rel="preload" as="image" href="/assets/utsman-card.jpg">
-<link rel="stylesheet" href="/css/style.css?v=20261118-1">
-<script>document.documentElement.classList.add("js-anim");</script>
+<link rel="icon" href="/assets/favicon.svg?v=20261201-3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/favicon.svg?v=20261201-3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/css/style.css?v=20261201-5">
 
 <script type="application/ld+json">
 {
@@ -58,9 +65,8 @@
       "@type": "WebSite",
       "@id": "https://utsman.works/#website",
       "url": "https://utsman.works/",
-      "name": "Utsman",
-      "inLanguage": ["id-ID", "en", "su-ID"],
-      "description": "Asisten AI untuk pekerjaan kantor, kebutuhan pribadi, dan urusan organisasi."
+      "name": "Utsman Agent",
+      "inLanguage": ["id-ID", "en"]
     },
     {
       "@type": "Organization",
@@ -68,29 +74,19 @@
       "name": "Utsman",
       "url": "https://utsman.works/",
       "email": "bahzimadina@gmail.com",
-      "logo": "https://utsman.works/assets/favicon.svg",
-      "image": "https://utsman.works/assets/utsman.jpg"
+      "logo": "https://utsman.works/assets/favicon.svg"
     },
     {
-      "@type": "Service",
-      "name": "Asisten AI Utsman",
-      "serviceType": "Asisten AI untuk pekerjaan kantor, pribadi, dan organisasi",
-      "provider": { "@id": "https://utsman.works/#organization" },
-      "areaServed": { "@type": "Country", "name": "Indonesia" },
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Pekerja kantor, profesional, pengurus organisasi"
-      },
-      "description": "Mencatat dan merangkum, menyusun laporan dan surat, mengingatkan jadwal, mengolah data keuangan, serta menyelesaikan pekerjaan kecil yang menumpuk.",
-      "offers": {
-        "@type": "Offer",
-        "availability": "https://schema.org/PreOrder",
-        "priceCurrency": "IDR",
-        "description": "Segera hadir. Kirim email untuk diberi tahu."
-      },
-      "isRelatedTo": [
-        { "@type": "SoftwareApplication", "name": "Hermes Agent", "applicationCategory": "AI agent platform" },
-        { "@type": "Thing", "name": "Model bahasa besar (LLM)" }
+      "@type": "Product",
+      "name": "Utsman Agent",
+      "image": "https://utsman.works/assets/utsman.jpg",
+      "brand": { "@id": "https://utsman.works/#organization" },
+      "description": "Asisten suara di meja praktik yang mengubah dikte dokter menjadi catatan SOAP dan kode ICD-10, meneruskan tindakan dan resep ke kasir serta apotek, dan mengirim pengingat kontrol lewat WhatsApp.",
+      "audience": { "@type": "MedicalAudience", "audienceType": "Dokter praktik, pengelola klinik, apoteker" },
+      "offers": [
+        { "@type": "Offer", "name": "Uji coba 7 hari", "price": "1000000", "priceCurrency": "IDR" },
+        { "@type": "Offer", "name": "Paket 1 ruang praktik", "price": "4500000", "priceCurrency": "IDR" },
+        { "@type": "Offer", "name": "Tambah ruang atau apotek", "price": "3500000", "priceCurrency": "IDR" }
       ]
     }
   ]
@@ -98,472 +94,352 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Lewati ke konten utama</a>
+<a class="skip-link" href="#main" data-i18n="skip">Lewati ke isi halaman</a>
 
-<header class="site-header">
+<div class="announce">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Utsman">
-      <svg class="brand-mark" viewBox="0 0 32 32" role="img" aria-hidden="true">
-        <circle cx="16" cy="16" r="15" fill="#101c33"/>
-        <path d="M16 6c1.9 2.2 2.8 4.6 2.8 7.4 0 3-1 5.6-2.8 7.7-1.8-2.1-2.8-4.7-2.8-7.7C13.2 10.6 14.1 8.2 16 6z" fill="#e3c675"/>
-        <circle cx="16" cy="24.6" r="2.1" fill="#b98b1e"/>
+    <span data-i18n="announce.text">Prototipe alat Utsman sudah bisa mendengar dan menampilkan status di meja dokter.</span>
+    <a href="/blog/utsman-device-progres-perangkat-fisik/" data-i18n="announce.link">Baca catatannya</a>
+  </div>
+</div>
+
+<header class="app-bar">
+  <div class="wrap app-bar-inner">
+    <a class="brand" href="/" aria-label="Utsman Agent">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+        <circle cx="16" cy="19" r="12" class="brand-bg"/>
+        <path d="M7.5 12.5V9.2C7.5 5.6 11 3.5 16 3.5s8.5 2.1 8.5 5.7v3.3Z" class="brand-peci"/>
+        <path d="M9 20h2.8l1.8-3.8 2.9 7.6 2-3.8H23" fill="none" class="brand-line" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span class="brand-name">Utsman</span>
+      <span>Utsman</span>
     </a>
-
-    <nav class="nav" aria-label="Navigasi utama" data-i18n-aria="nav.aria">
-      <a href="#kagunaan" data-i18n="nav.usage">Kegunaan</a>
-      <a href="#cara" data-i18n="nav.how">Cara kerja</a>
-      <a href="#teknologi" data-i18n="nav.tech">Teknologi</a>
-      <a href="#device" data-i18n="nav.device">Perangkat</a>
-      <a href="/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="#aman" data-i18n="nav.secure">Keamanan</a>
-
-      <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="lang.aria">
-        <button type="button" class="lang-btn is-on" data-lang="id" aria-pressed="true" title="Bahasa Indonesia" data-i18n-title="lang.id">ID</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English" data-i18n-title="lang.en">EN</button>
-        <button type="button" class="lang-btn" data-lang="su" aria-pressed="false" title="Bahasa Sunda" data-i18n-title="lang.su">SU</button>
-      </div>
-
-      <a class="nav-cta" href="mailto:bahzimadina@gmail.com?subject=Utsman.works%20—%20beri%20tahu%20saya" data-i18n="nav.cta">Coming soon</a>
+    <nav class="app-bar-nav" data-i18n-attr="aria-label:nav.aria" aria-label="Bagian halaman">
+      <a href="#cara-kerja" data-i18n="nav.how">Cara kerja</a>
+      <a href="#keamanan" data-i18n="nav.safety">Keamanan</a>
+      <a href="#harga" data-i18n="nav.price">Harga</a>
+      <a href="#tanya" data-i18n="nav.faq">Tanya jawab</a>
     </nav>
+    <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.aria" aria-label="Pilih bahasa">
+      <button type="button" class="lang-btn" data-lang="id" lang="id" aria-pressed="true" title="Bahasa Indonesia">ID</button>
+      <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+    </div>
+    <a class="btn btn-accent btn-sm bar-cta" href="#demo">
+      <span class="bar-cta-long" data-i18n="nav.cta">Jadwalkan demo</span>
+      <span class="bar-cta-short">Demo</span>
+    </a>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ================= HERO ================= -->
-  <section class="hero">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow" data-i18n="hero.eyebrow">Agen AI untuk pekerjaan sehari-hari</p>
-        <h1 data-i18n-html="hero.h1">Pekerjaan kecil yang menumpuk, <span class="accent">diselesaikan</span> oleh satu asisten.</h1>
-        <p class="lede" data-i18n="hero.lede">
-          Utsman mencatat, merangkum, menyusun, dan mengingatkan — untuk urusan kantor, kebutuhan pribadi,
-          maupun kegiatan organisasi. Anda cukup menyebut apa yang perlu dikerjakan, dengan bahasa sehari-hari.
-        </p>
+      <div class="hero-copy">
+        <h1 id="hero-title" data-i18n="hero.h1">Dokter cukup bicara. Rekam medis terisi sendiri.</h1>
+        <p class="hero-lede" data-i18n="hero.lede">Utsman adalah asisten suara di meja praktik. Ia mendengarkan dikte Anda, menyusun catatan SOAP lengkap dengan kode ICD&#8209;10, lalu meneruskan tindakan dan resep ke kasir serta apotek. Aplikasi RME yang sekarang tetap dipakai.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:bahzimadina@gmail.com?subject=Utsman.works%20—%20beri%20tahu%20saya" data-i18n="hero.cta1">
-            Beri tahu saya saat siap
-          </a>
-          <a class="btn btn-ghost" href="#kagunaan" data-i18n="hero.cta2">Lihat kegunaannya</a>
+          <a class="btn btn-accent" href="#demo" data-i18n="hero.cta1">Jadwalkan demo 15 menit</a>
+          <a class="btn btn-outline" href="#cara-kerja" data-i18n="hero.cta2">Lihat cara kerjanya</a>
         </div>
-        <p class="hero-note" data-i18n-html="hero.note">Masih disiapkan. Ingin dihubungi saat siap? <a href="mailto:bahzimadina@gmail.com?subject=Utsman.works%20—%20beri%20tahu%20saya">Kirim email</a>.</p>
-      </div>
-
-      <!-- Kartu profil: foto Utsman (asisten AI) -->
-      <div class="profile-card reveal">
-        <div class="profile-photo">
-          <img src="/assets/utsman-card.jpg" width="700" height="700"
-               alt="Utsman, asisten AI, memakai peci hitam dan kaus abu-abu" data-i18n-alt="hero.photo.alt"
-               fetchpriority="high" decoding="async">
-          <span class="profile-badge" data-i18n="hero.status">Segera hadir</span>
-        </div>
-        <div class="profile-meta">
-          <p class="profile-name">Utsman</p>
-          <p class="profile-role" data-i18n="hero.role">Asisten AI untuk kantor, pribadi, dan organisasi</p>
-          <ul class="profile-chips">
-            <li data-i18n="hero.chip1">WhatsApp</li>
-            <li data-i18n="hero.chip2">Telegram</li>
-            <li data-i18n="hero.chip3">Email</li>
-            <li data-i18n="hero.chip4">Utsman Device</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= MASALAH ================= -->
-  <section class="band" aria-labelledby="t-beres">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 id="t-beres" data-i18n="m.head">Yang tadinya menumpuk, kini beres.</h2>
-        <p data-i18n="m.sub">Pekerjaan kecil itu tidak sulit — hanya banyak dan saling mengejar. Ini yang berubah setelah diserahkan.</p>
-      </div>
-      <div class="pairs reveal">
-        <div class="pair"><span class="pair-x" aria-hidden="true">✕</span><p class="before" data-i18n="m.b1">Email, catatan, dan berkas tersebar di tiga tempat.</p></div>
-        <div class="pair"><span class="pair-check" aria-hidden="true">✓</span><p class="after" data-i18n="m.a1">Terkumpul jadi satu laporan yang jelas.</p></div>
-        <div class="pair"><span class="pair-x" aria-hidden="true">✕</span><p class="before" data-i18n="m.b2">Jadwal bentrok, ada yang terlewat.</p></div>
-        <div class="pair"><span class="pair-check" aria-hidden="true">✓</span><p class="after" data-i18n="m.a2">Diingatkan sebelum jadi masalah.</p></div>
-        <div class="pair"><span class="pair-x" aria-hidden="true">✕</span><p class="before" data-i18n="m.b3">Input data pagi-pagi, masih ada yang dobel.</p></div>
-        <div class="pair"><span class="pair-check" aria-hidden="true">✓</span><p class="after" data-i18n="m.a3">Dicatat sekali, diperiksa dua kali.</p></div>
-        <div class="pair"><span class="pair-x" aria-hidden="true">✕</span><p class="before" data-i18n="m.b4">Menyusun surat, poster, atau laporan selalu lama.</p></div>
-        <div class="pair"><span class="pair-check" aria-hidden="true">✓</span><p class="after" data-i18n="m.a4">Selesai dalam hitungan menit, Anda tinggal memeriksa.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= KAGUNAAN ================= -->
-  <section id="kagunaan" aria-labelledby="t-guna">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 id="t-guna" data-i18n="u.head">Tiga tempat Utsman paling membantu</h2>
-        <p data-i18n="u.sub">Satu asisten, tiga jenis pekerjaan. Bisa dipakai salah satu, bisa juga semuanya.</p>
-      </div>
-
-      <div class="cards">
-        <article class="card reveal">
-          <div class="card-illustration"><img src="/assets/ilustrasi-kantor.svg" width="220" height="132" alt="Ilustrasi meja kantor dan dokumen yang sedang dirapikan" loading="lazy" decoding="async"></div>
-          <div class="card-head">
-            <img class="card-avatar" src="/assets/avatar-kerja.jpg" width="112" height="112" alt="Utsman" loading="lazy" decoding="async">
-            <h3 data-i18n="u.k.title">Kantor</h3>
-          </div>
-          <p data-i18n="u.k.p">Pekerjaan administrasi yang menyita waktu.</p>
-          <ul>
-            <li data-i18n="u.k.l1">Merangkum rapat jadi notulen dan daftar tugas</li>
-            <li data-i18n="u.k.l2">Menyusun surat, laporan, dan bahan presentasi</li>
-            <li data-i18n="u.k.l3">Menyiapkan data sebelum rapat atau evaluasi</li>
-          </ul>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-illustration"><img src="/assets/ilustrasi-pribadi.svg" width="220" height="132" alt="Ilustrasi telepon dengan daftar tugas dan pengingat waktu" loading="lazy" decoding="async"></div>
-          <div class="card-head">
-            <img class="card-avatar" src="/assets/avatar-pribadi.jpg" width="112" height="112" alt="Utsman" loading="lazy" decoding="async">
-            <h3 data-i18n="u.p.title">Pribadi</h3>
-          </div>
-          <p data-i18n="u.p.p">Urusan sehari-hari yang mudah terlewat.</p>
-          <ul>
-            <li data-i18n="u.p.l1">Mengingatkan jadwal, tagihan, dan tanggal penting</li>
-            <li data-i18n="u.p.l2">Membantu menyusun rencana dan target pribadi</li>
-            <li data-i18n="u.p.l3">Merapikan catatan jadi tulisan yang beres</li>
-          </ul>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-illustration"><img src="/assets/ilustrasi-organisasi.svg" width="220" height="132" alt="Ilustrasi gedung organisasi dan laporan keuangan yang transparan" loading="lazy" decoding="async"></div>
-          <div class="card-head">
-            <img class="card-avatar" src="/assets/avatar-organisasi.jpg" width="112" height="112" alt="Utsman" loading="lazy" decoding="async">
-            <h3 data-i18n="u.o.title">Organisasi</h3>
-          </div>
-          <p data-i18n="u.o.p">Urusan bersama yang perlu transparan.</p>
-          <ul>
-            <li data-i18n="u.o.l1">Mencatat keuangan (kas, infak, donasi) dengan pemeriksaan otomatis</li>
-            <li data-i18n="u.o.l2">Membuat laporan kegiatan dan pengumuman</li>
-            <li data-i18n="u.o.l3">Mengelola data anggota, peserta, dan jadwal kegiatan</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= CARA KERJA ================= -->
-  <section class="band" id="cara" aria-labelledby="t-cara">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 id="t-cara" data-i18n="c.head">Cara kerjanya sederhana</h2>
-        <p data-i18n="c.sub">Tidak perlu belajar aplikasi baru. Tiga langkah, jalan.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="step-num" aria-hidden="true">1</div>
-          <h3 data-i18n="c.s1.t">Hubungkan</h3>
-          <p data-i18n="c.s1.p">Lewat WhatsApp, Telegram, atau email yang sudah dipakai sehari-hari.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-num" aria-hidden="true">2</div>
-          <h3 data-i18n="c.s2.t">Sebutkan tugasnya</h3>
-          <p data-i18n="c.s2.p">Bahasa sehari-hari saja. Tidak perlu merumuskan perintah yang rumit.</p>
-        </div>
-        <div class="step reveal">
-          <div class="step-num" aria-hidden="true">3</div>
-          <h3 data-i18n="c.s3.t">Anda yang memutuskan</h3>
-          <p data-i18n="c.s3.p">Utsman mengerjakan lalu melaporkan hasilnya. Keputusan tetap di Anda.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= CONTO TUGAS ================= -->
-  <section aria-labelledby="t-conto">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 id="t-conto" data-i18n="e.head">Contoh pekerjaan yang bisa diserahkan</h2>
-        <p data-i18n="e.sub">Ini baru sebagian. Kalau bisa dijelaskan, biasanya bisa dikerjakan.</p>
-      </div>
-      <ul class="chips reveal" style="list-style:none;padding:0">
-        <li class="chip" data-i18n="e.c1">Merangkum rapat</li>
-        <li class="chip" data-i18n="e.c2">Menyusun laporan bulanan</li>
-        <li class="chip" data-i18n="e.c3">Membuat poster kegiatan</li>
-        <li class="chip" data-i18n="e.c4">Mencatat keuangan organisasi</li>
-        <li class="chip" data-i18n="e.c5">Mengingatkan jadwal dan tagihan</li>
-        <li class="chip" data-i18n="e.c6">Menyiapkan surat resmi</li>
-        <li class="chip" data-i18n="e.c7">Menyusun bahan presentasi</li>
-        <li class="chip" data-i18n="e.c8">Merapikan data peserta</li>
-        <li class="chip" data-i18n="e.c9">Membuat ringkasan bacaan</li>
-        <li class="chip" data-i18n="e.c10">Mencari data yang tidak cocok</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ================= TEKNOLOGI ================= -->
-  <section class="band" id="teknologi" aria-labelledby="t-teknologi">
-    <div class="wrap">
-      <div class="tech-intro">
-        <div class="section-head reveal" style="margin-bottom:0">
-          <p class="eyebrow" data-i18n="t.eyebrow">Di balik layar</p>
-          <h2 id="t-teknologi" style="margin-top:18px" data-i18n="t.head">Teknologi yang menjalankannya</h2>
-          <p data-i18n="t.sub">Utsman bukan satu aplikasi tunggal. Ia berdiri di atas beberapa lapisan yang sudah terbukti, dan lapisan itu bisa diganti sesuai kebutuhan.</p>
-          <p class="tech-note" data-i18n="t.note">Pilihan teknologinya mengikuti kebutuhan. Yang penting: hasilnya rapi, bisa diperiksa, dan datanya tetap di tangan Anda.</p>
-        </div>
-
-        <div class="hero-art tech-art" aria-hidden="true">
-          <svg viewBox="0 0 540 470" role="img" aria-label="Ilustrasi asisten AI yang mengerjakan beberapa tugas sekaligus">
-            <defs>
-              <linearGradient id="g-doc" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2ede1"/>
-              </linearGradient>
-              <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#f0d99c"/><stop offset="1" stop-color="#b98b1e"/>
-              </linearGradient>
-              <radialGradient id="g-core" cx="50%" cy="38%" r="65%">
-                <stop offset="0" stop-color="#2a3c62"/><stop offset="1" stop-color="#101c33"/>
-              </radialGradient>
-              <clipPath id="clip-face"><circle cx="0" cy="0" r="64"/></clipPath>
-              <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-                <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#101c33" flood-opacity="0.16"/>
-              </filter>
-            </defs>
-
-            <ellipse cx="270" cy="392" rx="196" ry="26" fill="#101c33" opacity="0.07"/>
-
-            <!-- orbit lines -->
-            <g fill="none" stroke="#cbb98c" stroke-width="1.4" opacity="0.7">
-              <ellipse cx="270" cy="228" rx="196" ry="150" stroke-dasharray="5 7"/>
-              <ellipse cx="270" cy="228" rx="140" ry="212" stroke-dasharray="4 9" opacity="0.6"/>
-            </g>
-
-            <!-- document card -->
-            <g filter="url(#soft)" transform="translate(38 70) rotate(-6)">
-              <rect width="150" height="190" rx="14" fill="url(#g-doc)" stroke="#e3ddd0"/>
-              <rect x="20" y="24" width="72" height="9" rx="4.5" fill="#101c33" opacity="0.85"/>
-              <rect x="20" y="46" width="110" height="6" rx="3" fill="#9aa6bb"/>
-              <rect x="20" y="62" width="96" height="6" rx="3" fill="#9aa6bb"/>
-              <rect x="20" y="78" width="104" height="6" rx="3" fill="#9aa6bb"/>
-              <rect x="20" y="106" width="110" height="30" rx="8" fill="#f6efdd"/>
-              <path d="M32 126l10-9 9 6 13-13" fill="none" stroke="#b98b1e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <!-- chat card -->
-            <g filter="url(#soft)" transform="translate(370 46)">
-              <rect width="150" height="112" rx="14" fill="#ffffff" stroke="#e3ddd0"/>
-              <rect x="16" y="20" width="80" height="8" rx="4" fill="#101c33" opacity="0.8"/>
-              <rect x="16" y="38" width="110" height="6" rx="3" fill="#aab4c6"/>
-              <rect x="16" y="56" width="86" height="6" rx="3" fill="#aab4c6"/>
-              <g transform="translate(96 66)">
-                <circle cx="0" cy="0" r="20" fill="url(#g-gold)"/>
-                <path d="M-7 8C-2 2.6 2 2.6 7 8" stroke="#3a2a05" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-                <circle cx="-4" cy="-3" r="1.7" fill="#3a2a05"/><circle cx="4" cy="-3" r="1.7" fill="#3a2a05"/>
-              </g>
-            </g>
-
-            <!-- calendar card -->
-            <g filter="url(#soft)" transform="translate(352 250) rotate(4)">
-              <rect width="152" height="120" rx="14" fill="#ffffff" stroke="#e3ddd0"/>
-              <rect x="0" y="0" width="152" height="30" rx="14" fill="#101c33"/>
-              <rect x="0" y="20" width="152" height="10" fill="#101c33"/>
-              <rect x="18" y="42" width="20" height="16" rx="5" fill="#f0e6cf"/>
-              <rect x="46" y="42" width="20" height="16" rx="5" fill="#e3c675"/>
-              <rect x="74" y="42" width="20" height="16" rx="5" fill="#f0e6cf"/>
-              <rect x="18" y="66" width="20" height="16" rx="5" fill="#f0e6cf"/>
-              <rect x="46" y="66" width="20" height="16" rx="5" fill="#f0e6cf"/>
-              <rect x="74" y="66" width="20" height="16" rx="5" fill="#b98b1e"/>
-              <rect x="102" y="42" width="20" height="40" rx="5" fill="#f7f3e9"/>
-            </g>
-
-            <!-- agent core (foto Utsman, dipotong buleud) -->
-            <g transform="translate(270 228)">
-              <circle r="72" fill="url(#g-core)" opacity="0.25"/>
-              <image href="/assets/utsman-core.jpg" x="-64" y="-64" width="128" height="128"
-                     clip-path="url(#clip-face)" preserveAspectRatio="xMidYMid slice"/>
-              <circle r="64" fill="none" stroke="#e3c675" stroke-width="2.4"/>
-              <circle r="70" fill="none" stroke="#e3c675" stroke-width="1" opacity="0.45"/>
-              <g stroke="#e3c675" stroke-width="2" stroke-linecap="round" opacity="0.85">
-                <path d="M-78-38l-16-14"/><path d="M78-30l16-12"/><path d="M-84 44l-18 12"/><path d="M84 50l18 14"/>
-              </g>
-              <circle cx="-94" cy="-52" r="4" fill="#b98b1e"/><circle cx="94" cy="-42" r="4" fill="#b98b1e"/>
-              <circle cx="-102" cy="56" r="4" fill="#b98b1e"/><circle cx="102" cy="64" r="4" fill="#b98b1e"/>
-            </g>
-
-            <!-- checklist strip -->
-            <g filter="url(#soft)" transform="translate(56 288) rotate(3)">
-              <rect width="164" height="84" rx="14" fill="#ffffff" stroke="#e3ddd0"/>
-              <g transform="translate(18 22)">
-                <rect width="18" height="18" rx="5" fill="#1f7a52"/>
-                <path d="M4 9l4 4 7-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="28" y="3" width="94" height="7" rx="3.5" fill="#9aa6bb"/>
-              </g>
-              <g transform="translate(18 50)">
-                <rect width="18" height="18" rx="5" fill="#e3c675"/>
-                <rect x="28" y="3" width="70" height="7" rx="3.5" fill="#c3cbd8"/>
-              </g>
-            </g>
-          </svg>
-        </div>
-      </div>
-
-      <div class="tech-grid">
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
-          </span>
-          <h3 data-i18n="t.1.t">Hermes Agent</h3>
-          <p data-i18n="t.1.p">Platform agen yang menjalankan tugas, memakai alat (terminal, peramban, berkas), dan menjaga konteks pekerjaan.</p>
-        </article>
-
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></svg>
-          </span>
-          <h3 data-i18n="t.2.t">Model bahasa (LLM)</h3>
-          <p data-i18n="t.2.p">Model kecerdasan buatan untuk memahami permintaan dan menyusun hasil — dipilih sesuai jenis tugas, mutu, dan biaya.</p>
-        </article>
-
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="M9 9l2 5M15 9l-2 5M10 7h4"/></svg>
-          </span>
-          <h3 data-i18n="t.3.t">Agen spesialis</h3>
-          <p data-i18n="t.3.p">Beberapa agen dengan keahlian berbeda: penulisan, riset, gambar, dan pemeriksaan hasil sebelum dikirim.</p>
-        </article>
-
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7H7a4 4 0 000 8h2M15 7h2a4 4 0 010 8h-2"/><path d="M9 11h6"/></svg>
-          </span>
-          <h3 data-i18n="t.4.t">Integrasi data (MCP)</h3>
-          <p data-i18n="t.4.p">Tersambung ke aplikasi kerja seperti pembukuan dan arsip, jadi data tidak perlu disalin manual.</p>
-        </article>
-
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
-          </span>
-          <h3 data-i18n="t.5.t">Otomasi terjadwal</h3>
-          <p data-i18n="t.5.p">Tugas rutin berjalan sendiri pada waktunya: pengingat, rekap, dan pengumuman.</p>
-        </article>
-
-        <article class="tech-item reveal">
-          <span class="tech-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v10H8l-4 4V6z"/><path d="M8 10h8M8 13h5"/></svg>
-          </span>
-          <h3 data-i18n="t.6.t">Saluran yang sudah dipakai</h3>
-          <p data-i18n="t.6.p">WhatsApp, Telegram, dan email. Tidak ada aplikasi baru yang harus dipelajari.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= UTSMAN DEVICE ================= -->
-  <section id="device" aria-labelledby="t-device">
-    <div class="wrap device-grid">
-      <div class="reveal">
-        <p class="eyebrow" data-i18n="d.eyebrow">Dalam pengembangan · Perangkat fisik</p>
-        <h2 id="t-device" style="margin-top:18px" data-i18n="d.head">Utsman Device</h2>
-        <p class="device-lede" data-i18n="d.sub">
-          Selain lewat WhatsApp dan Telegram, Utsman sedang dikembangkan dalam bentuk perangkat meja berbasis SenseCAP Watcher — siap diajak bicara dan memproses tangkapan kamera langsung di jaringan lokal.
-        </p>
-        <ul class="device-list">
-          <li data-i18n="d.l1">Tampilan layar bundar penuh 360×360 dengan antarmuka "Mendengarkan..."</li>
-          <li data-i18n="d.l2">Tersambung ke server lokal utsman.local via MQTT &amp; pengaturan QR Wi-Fi</li>
-          <li data-i18n="d.l3">Pengambilan foto kamera resolusi penuh 480×480 untuk analisis server</li>
+        <ul class="trust" data-i18n-attr="aria-label:trust.aria" aria-label="Kepatuhan dan keamanan">
+          <li><b>UU PDP</b><span data-i18n="trust.1">No. 27/2022</span></li>
+          <li><b>Permenkes</b><span data-i18n="trust.2">No. 24/2022 RME</span></li>
+          <li><b data-i18n="trust.3.b">Suara</b><span data-i18n="trust.3">tidak disimpan</span></li>
         </ul>
-        <div class="hero-actions" style="margin-top:26px">
-          <a class="btn btn-primary" href="/blog/utsman-device-progres-perangkat-fisik/" data-i18n="d.cta" data-i18n-href="d.blogHref">Baca catatan progres</a>
+      </div>
+
+      <figure class="hero-media" data-i18n-attr="aria-label:card.aria" aria-label="Contoh: dikte dokter berubah menjadi catatan SOAP">
+        <img class="hero-media-bg" src="/assets/utsman-device-watcher.jpg" width="960" height="1280" alt="" fetchpriority="high">
+        <div class="glass-card">
+          <div class="chart-head">
+            <span class="chip chip-live"><img class="avatar-xs" src="/assets/utsman-core.jpg" width="24" height="24" alt=""><span data-i18n="card.live">Utsman mendengarkan</span></span>
+            <span class="chart-patient" data-i18n="card.patient">Ny. S, 34 th</span>
+          </div>
+          <blockquote class="dictation" data-i18n="card.quote">&ldquo;Batuk berdahak empat hari, demam ringan. Suhu 37,6, faring hiperemis. ISPA. Nebulizer, Ambroxol tiga kali satu, kontrol tiga hari.&rdquo;</blockquote>
+          <ol class="soap">
+            <li style="--i:0"><b>S</b><span data-i18n="card.s">Batuk berdahak 4 hari, demam ringan</span></li>
+            <li style="--i:1"><b>O</b><span data-i18n="card.o">Suhu <span class="num">37,6 &deg;C</span>, faring hiperemis</span></li>
+            <li style="--i:2"><b>A</b><span data-i18n="card.a">ISPA <span class="code">J06.9</span></span></li>
+            <li style="--i:3"><b>P</b><span data-i18n="card.p">Nebulizer, Ambroxol <span class="num">3&times;1</span>, kontrol 3 hari</span></li>
+          </ol>
+          <div class="chart-foot" style="--i:4">
+            <span class="utsman-says" data-i18n="card.wait">Sudah saya susun, Dok. Simpan?</span>
+            <span class="chip chip-ok">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="card.ok">Oke, simpan</span>
+            </span>
+          </div>
+        </div>
+        <figcaption class="sr-only" data-i18n="card.cap">Contoh kasus ISPA. Data pasien di atas hanya ilustrasi.</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt data-i18n="fact1.l">Draf SOAP siap</dt><dd data-i18n="fact1.v">&plusmn;5 detik</dd></div>
+        <div><dt data-i18n="fact2.l">Hemat waktu mengetik per hari</dt><dd data-i18n="fact2.v">&plusmn;45 menit</dd></div>
+        <div><dt data-i18n="fact3.l">Terpasang dan siap pakai</dt><dd data-i18n="fact3.v">3 hari</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Perkenalan Utsman -->
+  <section class="meet" data-i18n-attr="aria-label:meet.aria" aria-label="Kenalan dengan Utsman">
+    <div class="wrap">
+      <figure class="meet-inner">
+        <span class="meet-photo">
+          <svg class="meet-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <path d="M194.1 100.0 L194.9 106.2 L194.5 112.4 L193.0 118.5 L190.8 124.3 L188.3 130.0 L185.7 135.5 L183.2 141.0 L180.6 146.5 L177.6 151.8 L174.0 156.8 L169.8 161.2 L164.8 164.8 L159.4 167.8 L153.9 170.3 L148.6 172.7 L143.6 175.4 L138.8 178.7 L134.2 182.6 L129.5 186.8 L124.3 190.7 L118.7 193.9 L112.6 195.9 L106.3 196.5 L100.0 195.8 L93.8 194.1 L87.9 192.0 L82.1 189.8 L76.5 187.8 L70.8 186.0 L65.2 184.1 L59.6 181.9 L54.3 179.1 L49.5 175.6 L45.1 171.5 L41.1 167.1 L37.3 162.7 L33.4 158.4 L29.1 154.4 L24.4 150.5 L19.4 146.5 L14.7 142.1 L10.7 137.0 L7.8 131.3 L6.3 125.1 L6.2 118.7 L7.1 112.2 L8.6 106.0 L10.1 100.0 L11.3 94.2 L12.1 88.4 L12.5 82.6 L13.1 76.7 L14.0 70.8 L15.7 65.1 L18.2 59.6 L21.2 54.5 L24.6 49.6 L28.1 44.8 L31.4 39.9 L34.7 34.7 L38.1 29.4 L41.9 24.3 L46.3 19.7 L51.6 16.1 L57.5 13.7 L63.8 12.6 L70.3 12.5 L76.7 13.0 L82.8 13.4 L88.6 13.5 L94.3 12.9 L100.0 11.8 L105.9 10.5 L111.9 9.6 L118.0 9.4 L124.1 10.1 L130.0 11.7 L135.6 14.1 L141.0 16.9 L146.3 19.8 L151.7 22.6 L157.1 25.6 L162.4 28.8 L167.4 32.6 L171.7 37.1 L175.1 42.4 L177.4 48.3 L178.8 54.5 L179.7 60.7 L180.7 66.6 L182.0 72.2 L184.0 77.5 L186.7 82.8 L189.5 88.2 L192.2 94.0 L194.1 100.0Z"/>
+            <path d="M198.3 100.0 L198.0 106.4 L197.0 112.8 L195.3 118.9 L193.0 124.9 L190.4 130.7 L187.6 136.3 L184.6 141.7 L181.5 147.0 L178.3 152.3 L174.9 157.5 L171.2 162.5 L167.3 167.3 L162.9 171.7 L158.2 175.8 L153.0 179.3 L147.5 182.3 L141.7 184.7 L135.9 186.6 L129.9 188.1 L123.9 189.3 L118.0 190.4 L112.0 191.5 L106.1 192.5 L100.0 193.6 L93.8 194.5 L87.5 195.2 L81.0 195.4 L74.5 195.1 L68.1 194.0 L61.9 192.1 L56.0 189.2 L50.6 185.6 L45.7 181.2 L41.4 176.3 L37.6 171.1 L34.3 165.7 L31.1 160.4 L28.1 155.2 L25.0 150.1 L21.8 145.1 L18.5 140.2 L15.1 135.2 L11.7 130.0 L8.6 124.5 L5.8 118.7 L3.7 112.7 L2.3 106.4 L1.7 100.0 L2.0 93.6 L3.0 87.2 L4.7 81.1 L7.0 75.1 L9.6 69.3 L12.4 63.7 L15.4 58.3 L18.5 53.0 L21.7 47.7 L25.1 42.5 L28.8 37.5 L32.7 32.7 L37.1 28.3 L41.8 24.2 L47.0 20.7 L52.5 17.7 L58.3 15.3 L64.1 13.4 L70.1 11.9 L76.1 10.7 L82.0 9.6 L88.0 8.5 L93.9 7.5 L100.0 6.4 L106.2 5.5 L112.5 4.8 L119.0 4.6 L125.5 4.9 L131.9 6.0 L138.1 7.9 L144.0 10.8 L149.4 14.4 L154.3 18.8 L158.6 23.7 L162.4 28.9 L165.7 34.3 L168.9 39.6 L171.9 44.8 L175.0 49.9 L178.2 54.9 L181.5 59.8 L184.9 64.8 L188.3 70.0 L191.4 75.5 L194.2 81.3 L196.3 87.3 L197.7 93.6 L198.3 100.0Z"/>
+          </svg>
+          <img src="/assets/utsman.jpg" width="512" height="512" loading="lazy" decoding="async"
+               data-i18n-attr="alt:meet.alt" alt="Utsman, pria berpeci hitam dan berkemeja biru tua, tersenyum">
+        </span>
+        <div>
+          <blockquote class="meet-quote" data-i18n="meet.quote">&ldquo;Saya Utsman. Tugas saya mendengar, mencatat, dan mengingatkan. Keputusan medis tetap di tangan Dokter.&rdquo;</blockquote>
+          <figcaption class="meet-by" data-i18n="meet.by">Utsman, asisten di meja praktik</figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Cara kerja -->
+  <section class="section section-tint" id="cara-kerja" aria-labelledby="cara-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="cara-title" data-i18n="how.h2">Satu kali dikte, tiga meja terbantu</h2>
+          <p class="section-lede" data-i18n="how.lede">Pemeriksaan sering selesai dalam beberapa menit. Yang lama adalah mengetik ulang hal yang sama ke RME, pengantar kasir, dan catatan apotek.</p>
         </div>
       </div>
 
-      <div class="device-card reveal">
-        <div class="device-photo">
-          <img src="/assets/utsman-device-watcher.jpg" width="960" height="1280"
-               alt="Prototipe Utsman Device berbasis SenseCAP Watcher dengan layar bundar menampilkan avatar Utsman dan status Mendengarkan"
-               data-i18n-alt="d.photo.alt" loading="lazy" decoding="async">
-          <span class="profile-badge" data-i18n="d.badge">Prototipe aktif</span>
+      <ol class="feature-cards">
+        <li>
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z M18 11a6 6 0 0 1-12 0 M12 17v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <h3 data-i18n="how.s1.h">Di ruang periksa</h3>
+          <p data-i18n="how.s1.p">Anda bicara seperti biasa: keluhan, tanda vital, diagnosis, tindakan, dan resep. Draf SOAP muncul di layar. Periksa sebentar, lalu ucapkan &ldquo;Oke, simpan&rdquo;.</p>
+        </li>
+        <li>
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z M9 8h6 M9 12h6 M9 16h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 data-i18n="how.s2.h">Di kasir dan apotek</h3>
+          <p data-i18n="how.s2.p">Tindakan seperti nebulizer atau rawat luka langsung masuk nota, jadi tidak ada yang terlewat ditagih. Resep sampai ke apotek sebelum pasien keluar ruangan, sudah dicek interaksi obatnya.</p>
+        </li>
+        <li>
+          <span class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5Z M9 10h6 M9 13.5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 data-i18n="how.s3.h">Di WhatsApp pasien</h3>
+          <p data-i18n="how.s3.p">Pasien menerima aturan minum obat yang mudah dibaca ulang di rumah, ditambah pengingat sehari sebelum jadwal kontrol.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Keamanan -->
+  <section class="section" id="keamanan" aria-labelledby="aman-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="aman-title" data-i18n="safe.h2">Data pasien tetap di tangan Anda</h2>
+          <p class="section-lede" data-i18n="safe.p">Mengikuti UU Pelindungan Data Pribadi No. 27 Tahun 2022 dan Permenkes No. 24 Tahun 2022 tentang Rekam Medis.</p>
         </div>
+      </div>
+
+      <div class="safety-grid">
+        <figure class="device">
+          <img src="/assets/utsman-device-watcher.jpg" width="960" height="1280" loading="lazy" decoding="async"
+               data-i18n-attr="alt:device.alt" alt="Prototipe alat Utsman di meja, layar bundarnya menampilkan wajah Utsman dan tulisan Mendengarkan">
+          <figcaption data-i18n="device.cap">Prototipe alat Utsman di meja dokter</figcaption>
+        </figure>
+        <ul class="safety-list">
+          <li>
+            <span class="safety-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z M18 11a6 6 0 0 1-12 0 M12 17v4 M4 4l16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <div><h3 data-i18n="safe.1.h">Suara tidak disimpan</h3><p data-i18n="safe.1">Rekaman suara langsung dihapus setelah diubah jadi teks.</p></div>
+          </li>
+          <li>
+            <span class="safety-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6l7-3Z M9 11.5h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3 data-i18n="safe.2.h">Identitas disamarkan</h3><p data-i18n="safe.2">Nama dan identitas pasien disamarkan sebelum diproses AI.</p></div>
+          </li>
+          <li>
+            <span class="safety-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><h3 data-i18n="safe.3.h">Dokter yang memutuskan</h3><p data-i18n="safe.3">Tidak ada yang tersimpan ke RME tanpa persetujuan dokter.</p></div>
+          </li>
+          <li>
+            <span class="safety-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 7H6a4 4 0 0 0 0 8h3 M15 7h3a4 4 0 0 1 0 8h-3 M8 11h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <div><h3 data-i18n="safe.4.h">RME lama tetap dipakai</h3><p data-i18n="safe.4">Utsman menyambung ke RME yang sudah ada. Data lama tidak perlu dipindah.</p></div>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- ================= KEAMANAN ================= -->
-  <section class="band" id="aman" aria-labelledby="t-aman">
+  <!-- Harga -->
+  <section class="section section-tint" id="harga" aria-labelledby="harga-title">
     <div class="wrap">
-      <div class="trust reveal">
-        <div class="section-head" style="margin-bottom:0">
-          <h2 id="t-aman" data-i18n="a.head">Anda yang memegang datanya</h2>
-          <p data-i18n="a.sub">Asisten untuk pekerjaan harus bisa dipercaya. Ini prinsipnya.</p>
+      <div class="section-head">
+        <div>
+          <h2 id="harga-title" data-i18n="price.h2">Mulai dari uji coba 7 hari</h2>
+          <p class="section-lede" data-i18n="price.lede">Rasakan dulu di ruang praktik sendiri selama seminggu, baru putuskan.</p>
         </div>
-        <div class="trust-grid">
-          <div class="trust-item">
-            <h3><span class="tick" aria-hidden="true">✓</span> <span data-i18n="a.i1.t">Berjalan di server Anda</span></h3>
-            <p data-i18n="a.i1.p">Data dan riwayat pekerjaan tidak keluar dari sistem yang Anda kendalikan.</p>
+      </div>
+
+      <ul class="plans">
+        <li class="plan plan-start">
+          <div class="plan-info">
+            <h3 data-i18n="plan1.h">Uji coba 7 hari</h3>
+            <p data-i18n="plan1.p">Alat dipasang di satu ruang praktik bersama daftar tarif dan obat klinik Anda.</p>
           </div>
-          <div class="trust-item">
-            <h3><span class="tick" aria-hidden="true">✓</span> <span data-i18n="a.i2.t">Aksesnya dibatasi</span></h3>
-            <p data-i18n="a.i2.p">Siapa boleh menjalankan apa, tercatat dan bisa ditinjau kapan saja.</p>
+          <div class="plan-price">
+            <strong class="num">Rp1.000.000</strong>
+            <span data-i18n="plan1.note">deposit</span>
           </div>
-          <div class="trust-item">
-            <h3><span class="tick" aria-hidden="true">✓</span> <span data-i18n="a.i3.t">Bukan bahan pelatihan</span></h3>
-            <p data-i18n="a.i3.p">Isi pekerjaan Anda tidak dipakai untuk melatih model pihak ketiga.</p>
+          <button type="button" class="btn btn-accent" data-plan="trial" data-i18n="plan1.btn">Ajukan uji coba</button>
+        </li>
+        <li class="plan">
+          <div class="plan-info">
+            <h3 data-i18n="plan2.h">Paket 1 ruang praktik</h3>
+            <p data-i18n="plan2.p">Alat, pemasangan, sambungan ke RME, kasir, dan WhatsApp, serta pelatihan dokter dan staf.</p>
           </div>
-        </div>
+          <div class="plan-price">
+            <strong class="num">Rp4.500.000</strong>
+            <span data-i18n="plan2.note">lalu <span class="num">Rp600.000</span>/bulan mulai bulan kedua</span>
+          </div>
+          <button type="button" class="btn btn-outline" data-plan="room" data-i18n="plan2.btn">Pilih paket ini</button>
+        </li>
+        <li class="plan">
+          <div class="plan-info">
+            <h3 data-i18n="plan3.h">Tambah ruang atau apotek</h3>
+            <p data-i18n="plan3.p">Untuk poli kedua, poli gigi, KIA, atau meja apotek. Semua tersambung ke kasir yang sama.</p>
+          </div>
+          <div class="plan-price">
+            <strong class="num">Rp3.500.000</strong>
+            <span data-i18n="plan3.note"><span class="num">Rp450.000</span>/bulan per alat</span>
+          </div>
+          <button type="button" class="btn btn-outline" data-plan="extra" data-i18n="plan3.btn">Tanyakan</button>
+        </li>
+      </ul>
+
+      <ol class="timeline" data-i18n-attr="aria-label:tl.aria" aria-label="Jadwal pemasangan">
+        <li><b data-i18n="tl.1.d">Hari 0</b><span data-i18n="tl.1.t">Demo 15 menit di sela jam praktik</span></li>
+        <li><b data-i18n="tl.2.d">Hari 1 dan 2</b><span data-i18n="tl.2.t">Kami masukkan daftar tarif dan obat klinik</span></li>
+        <li><b data-i18n="tl.3.d">Hari 3</b><span data-i18n="tl.3.t">Alat terpasang, dokter dan staf dilatih</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Tanya jawab -->
+  <section class="section" id="tanya" aria-labelledby="tanya-title">
+    <div class="wrap faq-grid">
+      <h2 id="tanya-title" data-i18n="faq.h2">Pertanyaan yang sering muncul</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="faq.q1">Apakah aplikasi RME kami harus diganti?</summary>
+          <p data-i18n="faq.a1">Tidak. Utsman menyambung ke RME yang sudah Anda pakai. Riwayat pasien dan alur laporan tetap seperti sekarang.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q2">Apakah paham istilah medis yang dicampur bahasa sehari-hari?</summary>
+          <p data-i18n="faq.a2">Paham. Misalnya &ldquo;batuk berdahak empat hari&rdquo;, &ldquo;faring hiperemis&rdquo;, atau &ldquo;tiga kali satu sesudah makan&rdquo;. Semuanya dipilah ke kolom S, O, A, dan P.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q3">Apakah hasil AI langsung tersimpan?</summary>
+          <p data-i18n="faq.a3">Tidak. Draf selalu tampil dulu di layar. Data baru masuk ke RME, kasir, dan apotek setelah dokter menyetujuinya.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.q4">Deposit uji coba dipakai untuk apa?</summary>
+          <p data-i18n="faq.a4">Untuk menyiapkan alat serta daftar tarif dan obat klinik Anda selama 7 hari pemakaian. Perhitungannya jika lanjut ke paket penuh kami jelaskan saat demo.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- ================= CTA ================= -->
-  <section class="cta" aria-labelledby="t-cta">
+  <!-- Demo -->
+  <section class="section section-tint" id="demo" aria-labelledby="demo-title">
     <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2 id="t-cta" data-i18n="cta.head">Masih disiapkan</h2>
-        <p data-i18n="cta.p">
-          Utsman sedang dibangun bertahap. Ingin diberi tahu saat siap — atau ingin membahas pemakaiannya
-          untuk kantor, kebutuhan pribadi, atau organisasi Anda? Kirim email saja.
-        </p>
-        <a class="btn btn-gold" href="mailto:bahzimadina@gmail.com?subject=Utsman.works%20—%20beri%20tahu%20saya&amp;body=Assalamualaikum%2C%20saya%20ingin%20diberi%20tahu%20saat%20Utsman%20siap." data-i18n="cta.btn">
-          Kirim email
-        </a>
+      <div class="cta">
+        <div class="cta-copy">
+          <h2 id="demo-title" data-i18n="demo.h2">Undang Utsman ke ruang praktik Anda</h2>
+          <p data-i18n="demo.p">Kami datang membawa Utsman di sela jam praktik. Cukup 15 menit, antrean pasien tetap jalan, dan tidak ada kewajiban berlangganan.</p>
+          <p class="cta-mail"><span data-i18n="demo.mail">Lebih suka email? Tulis ke</span> <a href="mailto:bahzimadina@gmail.com">bahzimadina@gmail.com</a></p>
+        </div>
+
+        <!-- Isi data-wa dengan nomor WhatsApp format internasional tanpa + (contoh 6281234567890). Kosong = hanya email. -->
+        <form class="form" id="demo-form" data-wa="" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="f.name">Nama dokter atau penanggung jawab</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="dr. Hendra" aria-describedby="f-name-err">
+            <p class="field-error" id="f-name-err" data-i18n="f.name.err" hidden>Isi nama yang bisa kami hubungi.</p>
+          </div>
+          <div class="field">
+            <label for="f-clinic" data-i18n="f.clinic">Nama klinik atau apotek, dan kota</label>
+            <input id="f-clinic" name="clinic" type="text" autocomplete="organization" required placeholder="Klinik Sehat, Bandung" aria-describedby="f-clinic-err">
+            <p class="field-error" id="f-clinic-err" data-i18n="f.clinic.err" hidden>Isi nama klinik dan kotanya.</p>
+          </div>
+          <div class="field">
+            <label for="f-plan" data-i18n="f.plan">Yang ingin dibahas</label>
+            <select id="f-plan" name="plan">
+              <option value="demo" data-i18n="opt.demo">Demo 15 menit</option>
+              <option value="trial" data-i18n="opt.trial">Uji coba 7 hari</option>
+              <option value="room" data-i18n="opt.room">Paket 1 ruang praktik</option>
+              <option value="extra" data-i18n="opt.extra">Tambah ruang atau apotek</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-time"><span data-i18n="f.time">Waktu luang</span> <span class="optional" data-i18n="f.optional">(boleh dikosongkan)</span></label>
+            <input id="f-time" name="time" type="text" data-i18n-attr="placeholder:f.time.ph" placeholder="Selasa pukul 13.00">
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-accent btn-block" data-send="wa" hidden>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.2A8 8 0 1 1 20 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span data-i18n="f.send.wa">Kirim lewat WhatsApp</span>
+            </button>
+            <button type="submit" class="btn btn-accent btn-block" data-send="email">
+              <span data-i18n="f.send.email">Kirim lewat email</span>
+            </button>
+          </div>
+          <p class="form-note" id="form-note" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="footer">
   <div class="wrap">
-    <p data-i18n="f.rights">© 2026 Utsman · utsman.works</p>
-    <div class="foot-links">
-      <a href="#kagunaan" data-i18n="nav.usage">Kegunaan</a>
-      <a href="#cara" data-i18n="nav.how">Cara kerja</a>
-      <a href="#teknologi" data-i18n="nav.tech">Teknologi</a>
-      <a href="#device" data-i18n="nav.device">Perangkat</a>
-      <a href="/blog/" data-i18n="nav.blog">Blog</a>
-      <a href="mailto:bahzimadina@gmail.com?subject=Utsman.works%20—%20beri%20tahu%20saya" data-i18n="f.email">Email</a>
+    <div class="footer-top">
+      <a class="brand" href="/" aria-label="Utsman Agent">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <circle cx="16" cy="19" r="12" class="brand-bg"/>
+          <path d="M7.5 12.5V9.2C7.5 5.6 11 3.5 16 3.5s8.5 2.1 8.5 5.7v3.3Z" class="brand-peci"/>
+          <path d="M9 20h2.8l1.8-3.8 2.9 7.6 2-3.8H23" fill="none" class="brand-line" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Utsman</span>
+      </a>
+      <nav class="footer-cols" data-i18n-attr="aria-label:foot.aria" aria-label="Tautan lain">
+        <div>
+          <p data-i18n="foot.product">Produk</p>
+          <a href="#cara-kerja" data-i18n="nav.how">Cara kerja</a>
+          <a href="#keamanan" data-i18n="nav.safety">Keamanan</a>
+          <a href="#harga" data-i18n="nav.price">Harga</a>
+        </div>
+        <div>
+          <p data-i18n="foot.more">Lainnya</p>
+          <a href="/blog/" data-i18n="foot.blog">Catatan pengembangan</a>
+          <a href="#tanya" data-i18n="nav.faq">Tanya jawab</a>
+          <a href="mailto:bahzimadina@gmail.com">Email</a>
+        </div>
+      </nav>
     </div>
+    <p class="footer-copy" data-i18n="foot.copy">&copy; 2026 Utsman. Dibuat untuk klinik dan apotek di Indonesia.</p>
   </div>
 </footer>
 
-<script src="/assets/i18n.js?v=20261118-1" defer></script>
-<script>
-  // Animasi muncul perlahan — dilewati bila pengguna memilih mengurangi gerakan.
-  (function () {
-    var items = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window) ||
-        window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      items.forEach(function (el) { el.classList.add('is-in'); });
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
-    items.forEach(function (el) { io.observe(el); });
-
-    setTimeout(function () {
-      var kari = document.querySelectorAll('.reveal:not(.is-in)');
-      if (kari.length) { kari.forEach(function (el) { el.classList.add('is-in'); }); }
-    }, 2500);
-  })();
-</script>
+<script src="/assets/i18n.js?v=20261201-4" defer></script>
+<script src="/assets/clinic-app.js?v=20261201-3" defer></script>
 </body>
 </html>

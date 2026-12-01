@@ -1,31 +1,23 @@
 # utsman.works
 
-Landing page statik pikeun **Utsman** — asisten AI pikeun pagawéan kantor, pribadi, jeung organisasi.
+Landing page statik untuk **Utsman Agent (Solusi Klinik & Apotek)**: perangkat asisten AI meja praktik untuk pencatatan Rekam Medis Elektronik (SOAP dan ICD-10) lewat suara, pengamanan tagihan kasir serta resep apotek, dan pengingat jadwal kontrol via WhatsApp pasien.
 
-## Eusi
+## Struktur Berkas
 
-- `index.html` — halaman utama (semantic + SEO: meta, Open Graph, Twitter card, JSON-LD).
-- `css/style.css` — desain (navy + emas, latar krem), responsif, hormat kana `prefers-reduced-motion`.
-- `assets/` — poto Utsman (banner héro + 3 kartu kagunaan), favicon, og-image.png, i18n.js.
-- `robots.txt`, `sitemap.xml` — SEO.
-- `Dockerfile`, `docker-compose.yml` — nginx statik, gabung ka jaringan `webnet`.
+- `index.html`: halaman utama satu kolom (hero, cara kerja, keamanan, harga, tanya jawab, formulir demo).
+- `css/style.css`: token Material Design 3 (terang dan gelap otomatis) dan gaya komponen.
+- `assets/i18n.js`: terjemahan bahasa Inggris dan tombol ID/EN (`?lang=en`).
+- `assets/clinic-app.js`: tombol paket mengisi formulir; formulir membuka WhatsApp (jika `data-wa` diisi) atau email dengan pesan terisi.
+- `assets/`: foto prototipe alat (`utsman-device-watcher.jpg`), ikon situs (`favicon.svg`), gambar Open Graph (`og-image.png`).
+- `og.html`: sumber gambar `og-image.png` (tangkapan 1200x630).
+- `DESIGN.md`: arah visual, warna, huruf, dan aturan menulis.
+- `robots.txt`, `sitemap.xml`: berkas perayapan dan SEO.
+- `Dockerfile`, `docker-compose.yml`, `nginx.conf`: konfigurasi kontainer Nginx statik pada jaringan `webnet`.
 
-## Ngajalankeun di server
+## Menjalankan di Server
 
 ```bash
-sudo docker compose up -d --build      # port 80 internal, diakses ngaliwatan web-gateway (Host: utsman.works)
+sudo docker compose up -d --build
 ```
 
-Routing: tambahkeun `utsman.works utsman-works;` jeung `www.utsman.works utsman-works;`
-kana blok `map $http_host $backend` dina `/etc/nginx/conf.d/default.conf` kontainer `web-gateway`, teras reload nginx.
-
-## DNS
-
-Domain `utsman.works` kudu nunjuk ka IP server (43.156.188.92) — rékaman `A` (jeung `www`).
-Upami di Cloudflare: `proxied` + mode SSL **Flexible** supados HTTPS di edge.
-
-## SEO
-
-- `<title>` + meta description, canonical, og:image (1200×630).
-- JSON-LD: WebSite, Organization, Service (+ status pre-order / coming soon).
-- Ilustrasi SVG (gancang), euweuh font eksternal, JS minimal.
+Kontainer berjalan di port 80 internal dan dihubungkan melalui `web-gateway` untuk domain `utsman.works` dan `www.utsman.works`.
