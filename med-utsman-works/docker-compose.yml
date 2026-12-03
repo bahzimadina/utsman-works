@@ -1,0 +1,12 @@
+services:
+  med-utsman-works:
+    build: .
+    image: med-utsman-works:latest
+    container_name: med-utsman-works
+    restart: unless-stopped
+    networks:
+      - webnet
+
+networks:
+  webnet:
+    external: true
