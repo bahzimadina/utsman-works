@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dikte rekam medis untuk klinik | Medical Assistant Utsman</title>
+<meta name="description" content="Dokter mendikte, draf SOAP dan saran ICD-10 siap diperiksa, lalu tersimpan ke RME yang sudah dipakai klinik. Daftar demo 15 menit untuk klinik di Bandung Raya.">
+<link rel="canonical" href="https://med.utsman.works/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#fbf8f2">
+<meta property="og:title" content="Medical Assistant Utsman: pulang tepat waktu, rekam medis sudah terisi">
+<meta property="og:description" content="Dikte 15 detik, draf SOAP siap Anda periksa. Tanpa ganti aplikasi RME.">
+<meta property="og:url" content="https://med.utsman.works/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Medical Assistant Utsman">
+<meta property="og:image" content="https://med.utsman.works/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Medical Assistant Utsman: pulang tepat waktu, rekam medis sudah terisi.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://med.utsman.works/#website", "url": "https://med.utsman.works/", "name": "Medical Assistant Utsman", "inLanguage": "id-ID", "publisher": {"@id": "https://utsman.works/#organization"}}, {"@type": "Organization", "@id": "https://utsman.works/#organization", "name": "utsman.works", "url": "https://utsman.works/", "logo": "https://utsman.works/assets/favicon.svg"}, {"@type": "Service", "@id": "https://med.utsman.works/#layanan", "name": "Medical Assistant Utsman", "serviceType": "Dikte rekam medis dengan suara untuk klinik", "description": "Perangkat suara di meja praktik. Dokter mendikte hasil pemeriksaan, lalu draf SOAP dan saran kode ICD-10 disusun untuk diperiksa dokter dan disimpan ke rekam medis elektronik (RME) yang sudah dipakai klinik.", "url": "https://med.utsman.works/", "provider": {"@id": "https://utsman.works/#organization"}, "areaServed": {"@type": "AdministrativeArea", "name": "Bandung Raya, Jawa Barat, Indonesia"}, "audience": {"@type": "Audience", "audienceType": "Klinik pratama, praktik dokter mandiri, dan apotek"}, "offers": {"@type": "Offer", "url": "https://med.utsman.works/#uji-coba", "priceCurrency": "IDR", "availability": "https://schema.org/PreOrder", "priceSpecification": [{"@type": "UnitPriceSpecification", "name": "Perangkat dan pemasangan, per meja", "price": 4500000, "priceCurrency": "IDR"}, {"@type": "UnitPriceSpecification", "name": "Langganan per bulan", "price": 600000, "priceCurrency": "IDR", "unitCode": "MON"}]}}, {"@type": "FAQPage", "@id": "https://med.utsman.works/#faq", "mainEntity": [{"@type": "Question", "name": "Bagaimana kalau sistem salah dengar nama obat atau dosis?", "acceptedAnswer": {"@type": "Answer", "text": "Semua draf tampil di layar dan harus Anda setujui sebelum disimpan. Dosis dan obat berisiko tinggi diberi tanda khusus. Kamus obat disesuaikan dengan klinik Anda di minggu pertama."}}, {"@type": "Question", "name": "Kalau Wi-Fi klinik mati?", "acceptedAnswer": {"@type": "Answer", "text": "Perangkat pindah ke jalur SIM cadangan. Bila itu pun terputus, rekaman ditahan sementara dalam bentuk terenkripsi, dikirim saat koneksi kembali, lalu dihapus."}}, {"@type": "Question", "name": "RME saya tidak bisa disambungkan ke aplikasi lain. Bisa?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa. Pengisian otomatis bekerja lewat browser, seperti orang mengetik di formulir RME, jadi tidak memerlukan API. Bila belum memungkinkan, tersedia salin-tempel satu klik."}}, {"@type": "Question", "name": "Bahasa apa yang dipahami?", "acceptedAnswer": {"@type": "Answer", "text": "Bahasa Indonesia sehari-hari, campur istilah medis, singkatan, serta nama obat generik dan paten."}}, {"@type": "Question", "name": "Berapa biayanya setelah uji coba?", "acceptedAnswer": {"@type": "Answer", "text": "Perangkat dan pemasangan Rp4.500.000 per meja, dan deposit Rp1.000.000 sudah termasuk di dalamnya. Langganan Rp600.000 per bulan. Kalau tidak lanjut setelah 7 hari, deposit dikembalikan penuh."}}, {"@type": "Question", "name": "Kalau perangkat bermasalah?", "acceptedAnswer": {"@type": "Answer", "text": "Admin klinik mendapat jalur dukungan WhatsApp khusus, dan unit yang bermasalah kami ganti."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f2; --surface:#ffffff; --ink:#101c33; --muted:#5b6880; --line:#e3ddd0;
+  --brand:#101c33; --brand-ink:#ffffff; --brand-soft:#f6efdd; --accent:#b98b1e; --gold-text:#80600f; --gold-soft:#e3c675; --gold-line:#efe2c2; --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --radius:14px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+img,svg{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--surface);padding:8px 12px;z-index:10}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em;margin:0 0 .5em}
+h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,5vw,3.2rem)}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0 0 1em}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--brand);cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-primary{background:var(--brand);color:var(--brand-ink)}
+.btn-primary:hover{background:#22304d;border-color:#22304d}
+.btn-ghost{background:transparent;color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+header.site{position:sticky;top:0;z-index:5;background:rgba(251,248,242,.9);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:700;text-decoration:none;color:var(--ink);font-size:1.05rem}
+.logo span{color:var(--brand)}
+header nav{display:flex;gap:22px;align-items:center}
+header nav a.navlink{color:var(--muted);text-decoration:none;font-size:.95rem}
+header nav a.navlink:hover{color:var(--ink)}
+header .btn{min-height:40px;padding:8px 16px;font-size:.92rem}
+@media (max-width:760px){header nav a.navlink{display:none}}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:650;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--gold-line);color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:18px}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
+.fine{font-size:.9rem;color:var(--muted)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.hero{padding-top:36px}}
+
+/* device mock */
+.device{background:#101c33;border-radius:28px;padding:22px;box-shadow:0 24px 48px -24px rgba(16,28,51,.35);max-width:420px;margin:0 auto;width:100%}
+.screen{background:#ffffff;border-radius:14px;padding:16px 18px;font-size:.86rem;line-height:1.45}
+.screen .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:.78rem;color:var(--muted)}
+.screen .rec{display:inline-flex;align-items:center;gap:6px}
+.screen .rec i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.soap{display:grid;grid-template-columns:22px 1fr;gap:4px 8px}
+.soap b{color:var(--brand)}
+.flag{background:#fbe9df;color:#7a3214;border-radius:6px;padding:1px 6px;font-weight:600}
+.icd{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.device-btns{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.hw-btn{width:56px;height:56px;border-radius:50%;background:#22304d;border:3px solid #35466b}
+.hw-btn.main{background:var(--brand);border-color:#f0dca0}
+.hw-label{color:#cdd3df;font-size:.75rem;text-align:center;margin-top:6px}
+.screen-ok{display:flex;gap:8px;margin-top:12px}
+.screen-ok span{flex:1;text-align:center;border-radius:8px;padding:6px 0;font-weight:600;font-size:.8rem}
+.screen-ok .ok{background:var(--brand);color:#fff}
+.screen-ok .edit{background:#f6efdd;color:var(--ink)}
+
+section{padding:72px 0}
+section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:640px;margin-bottom:36px}
+
+/* problem */
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pain{border-left:3px solid var(--accent);padding:4px 0 4px 16px}
+.pain p{margin:0;color:var(--muted)}
+@media (max-width:760px){.pains{grid-template-columns:1fr}}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:22px;counter-increment:s}
+.steps li::before{content:counter(s);display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:14px}
+.steps p{margin:0;color:var(--muted);font-size:.96rem}
+.callout{margin-top:28px;font-weight:600;font-size:1.08rem}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.steps{grid-template-columns:1fr}}
+
+/* two col */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:28px}}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line)}
+.checks li:last-child{border-bottom:0}
+.checks li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:2.5px solid var(--brand);border-bottom:2.5px solid var(--brand);transform:rotate(-45deg)}
+
+/* offer */
+.offer{background:var(--ink);color:#fff;border-radius:22px;padding:44px}
+.offer h2{color:#fff}
+.offer .checks li{border-color:rgba(255,255,255,.18)}
+.offer .checks li::before{border-color:#e3c675}
+.offer .btn-primary{background:var(--gold-soft);color:var(--ink);border-color:var(--gold-soft)}
+.offer .btn-primary:hover{background:#ecd592}
+.offer .fine{color:#cdd3df}
+@media (max-width:600px){.offer{padding:28px 22px}}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-weight:400;font-size:1.4rem;line-height:1;color:var(--brand)}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* form */
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:32px}
+label{display:block;font-weight:600;font-size:.95rem;margin:0 0 6px}
+label small{font-weight:400;color:var(--muted)}
+input,select{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.field{margin-bottom:16px}
+.form-card .btn{width:100%;margin-top:6px}
+.err{color:#a3301b;font-size:.88rem;margin-top:6px;display:none}
+
+footer{padding:40px 0;font-size:.92rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between}
+footer a{color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}
+
+/* sticky mobile cta */
+.mcta{display:none}
+@media (max-width:760px){
+  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+  body{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* nada warna utsman.works: krem, biru tua, emas */
+.eyebrow{color:var(--gold-text)}
+.hw-btn.main{background:var(--accent)}
+.flag{background:#f6efdd;color:#6b4e0c;white-space:nowrap}
+.soap b{color:var(--gold-text)}
+.steps li::before{background:var(--brand-soft);color:var(--gold-text);border:1px solid var(--gold-line)}
+.checks li::before{border-color:var(--accent)}
+details summary::after{color:var(--gold-text)}
+.logo{font-family:var(--serif)}
+.logo span{color:var(--gold-text)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{background:#fff;border-color:var(--gold-soft)}
+.form-card,.steps li{border-radius:24px}
+input:focus,select:focus{border-color:var(--accent)}
+
+/* v4: animasi */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:20}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.device .hid{opacity:0;transform:translateY(5px)}
+.device .soap>*,.device .icd,.device .screen-ok{transition:opacity .35s ease,transform .35s ease}
+.hw-btn.main.pulse{animation:hwpulse 1s ease-in-out infinite}
+@keyframes hwpulse{0%,100%{box-shadow:0 0 0 0 rgba(227,198,117,0)}50%{box-shadow:0 0 0 9px rgba(227,198,117,.35)}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hw-btn.main.pulse{animation:none}}
+/* ===== v5: ikon, ornamen, sosok Utsman ===== */
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+svg.i{width:24px;height:24px;max-width:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px;flex:none}
+.rings{position:absolute;pointer-events:none;color:var(--accent);max-width:none}
+.rings circle{fill:none;stroke:currentColor;stroke-width:1.2;opacity:.14;animation:ring 6s ease-in-out infinite}
+.rings circle:nth-child(2){animation-delay:.6s}.rings circle:nth-child(3){animation-delay:1.2s}.rings circle:nth-child(4){animation-delay:1.8s}
+@keyframes ring{0%,100%{opacity:.12}40%{opacity:.46}}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(540px 400px at 88% 10%,rgba(227,198,117,.32),transparent 70%),radial-gradient(420px 320px at 0% 100%,rgba(227,198,117,.2),transparent 70%)}
+.hero::after{content:"";position:absolute;left:0;bottom:0;width:280px;height:190px;pointer-events:none;background-image:radial-gradient(rgba(185,139,30,.4) 1.4px,transparent 1.7px);background-size:18px 18px;-webkit-mask-image:linear-gradient(45deg,#000,transparent 68%);mask-image:linear-gradient(45deg,#000,transparent 68%)}
+.hero .wrap{position:relative;z-index:1}
+.hero>.rings{right:-170px;top:-200px;width:640px;height:640px}
+.eyebrow.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:.08em;animation:dot 2.4s ease-in-out infinite}
+@keyframes dot{0%,100%{box-shadow:0 0 0 0 rgba(185,139,30,.5)}60%{box-shadow:0 0 0 7px rgba(185,139,30,0)}}
+
+.ava{position:relative;display:inline-block;width:44px;height:44px;border-radius:50%;flex:none;background:var(--ink)}
+.ava img{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--gold-soft)}
+.ava::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--accent);opacity:0;animation:halo 2.8s ease-out infinite}
+.agent.listening .ava::after{animation-duration:1.1s}
+@keyframes halo{0%{opacity:.6;transform:scale(.92)}100%{opacity:0;transform:scale(1.3)}}
+.agent{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--gold-line);border-radius:999px;padding:6px 18px 6px 6px;box-shadow:0 2px 6px rgba(16,28,51,.07),0 14px 30px rgba(16,28,51,.12)}
+.agent-t{display:flex;flex-direction:column;line-height:1.25;text-align:left}
+.agent-t b{font-size:.92rem}
+.agent-t small{font-size:.8rem;color:var(--gold-text);min-width:10.5em}
+.device-wrap{position:relative;max-width:420px;margin:26px auto 0;width:100%}
+.dev-agent{position:absolute;left:-22px;top:-36px;z-index:2}
+.dev-cap{text-align:center;margin:12px 0 0}
+@media (max-width:860px){.dev-agent{left:-6px}}
+
+.ico{display:inline-flex;width:48px;height:48px;border-radius:14px;background:var(--brand-soft);border:1px solid var(--gold-line);color:var(--gold-text);align-items:center;justify-content:center;margin-bottom:14px;flex:none;transition:background .25s ease,color .25s ease,border-color .25s ease}
+.pain{border-left:0;padding:24px;background:var(--bg);border:1px solid var(--line);border-radius:24px;transition:opacity .6s ease,transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.steps li{position:relative;transition:opacity .6s ease,transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.pain:hover,.steps li:hover,.pain.reveal.in:hover,.steps li.reveal.in:hover{transform:translateY(-4px);box-shadow:0 2px 6px rgba(16,28,51,.07),0 18px 40px rgba(16,28,51,.08);border-color:var(--gold-soft)}
+.pain:hover .ico,.steps li:hover .ico{background:var(--ink);border-color:var(--ink);color:var(--gold-soft)}
+.steps li::before{position:absolute;top:16px;right:20px;display:block;width:auto;height:auto;background:none;border:0;border-radius:0;margin:0;font-family:var(--serif);font-size:2.4rem;line-height:1;color:var(--gold-line)}
+.checks.icons li{padding-left:42px}
+.checks.icons li::before{display:none}
+.checks.icons svg.i{position:absolute;left:2px;top:13px;width:22px;height:22px;color:var(--gold-text)}
+.offer .checks.icons svg.i{color:var(--gold-soft)}
+.illo{display:block;width:100%;max-width:360px;height:132px;margin:24px 0 0;padding:10px 0 4px;background:var(--bg);border:1px solid var(--line);border-radius:16px}
+.illo.w{background:#fff}
+.illo .pulse{animation:pulse 2.4s ease-in-out infinite}
+.illo .p2{animation-delay:.5s}.illo .p3{animation-delay:1s}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+.offer{position:relative;overflow:hidden}
+.offer>*{position:relative;z-index:1}
+.offer>.rings{position:absolute;z-index:0;right:-170px;top:-190px;width:500px;height:500px;color:var(--gold-soft);opacity:.5}
+footer .fl{display:inline-flex;align-items:center;gap:10px}
+footer .fl svg{width:24px;height:24px;flex:none}
+@media (prefers-reduced-motion:reduce){.rings circle,.ava::after,.eyebrow.live::before,.illo .pulse{animation:none}}
+/* Area ketuk minimal 44px di ponsel (audit SEO 3 Des 2026) */
+details{padding:8px 0}
+details summary{padding:12px 0;min-height:48px;align-items:center}
+details p{margin:0 0 12px}
+footer nav{gap:4px 18px}
+footer nav a,footer a[href^="mailto:"]{display:inline-block;padding:11px 0}
+a.arrow{display:inline-block;padding:11px 0;margin:-11px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#utama">Langsung ke isi</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7"/></symbol>
+<symbol id="i-doc-check" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 14.5l2 2 3.5-4"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v10M8 10.5l4 4 4-4"/><path d="M4.5 15v3.5A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5V15"/></symbol>
+<symbol id="i-device" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="13" rx="3"/><circle cx="12" cy="10" r="2.6"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5.5" y="4.5" width="13" height="16" rx="2.5"/><path d="M9 4.5v-1h6v1M9 10h6M9 13.5h6M9 17h3.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></symbol>
+<symbol id="i-medic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5v6a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 5 12.5z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8V16c1.5 1.4 3.4 2 5.5 2s4-.6 5.5-2v-4.2M21.5 9.5V15"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M5 20.5v-15A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5v15M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5v9M3.5 20.5h17M8.5 8h3M8.5 11.5h3M8.5 15h3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6.5h14M5 11h14M5 15.5h9"/></symbol>
+<symbol id="i-mask" viewBox="0 0 24 24"><path d="M3 12s3.2-6 9-6 9 6 9 6-3.2 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/><path d="M4.5 19.5l15-15"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3.5l1.9 5 5 1.9-5 1.9-1.9 5-1.9-5-5-1.9 5-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.5 2.5 4.9-5.3"/></symbol>
+<symbol id="i-listen" viewBox="0 0 24 24"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3.5" y="13" width="4" height="6.5" rx="1.8"/><rect x="16.5" y="13" width="4" height="6.5" rx="1.8"/></symbol>
+<symbol id="i-sample" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="12" rx="2.5"/><path d="M10.5 8.8v4.4l3.8-2.2zM8.5 20h7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></symbol>
+<symbol id="i-daily" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16M9 14.8l2 2 4-4.2"/></symbol>
+<symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 4v5a4 4 0 0 0 8 0V4"/><path d="M10 13v2.5a4.5 4.5 0 0 0 9 0V14"/><circle cx="19" cy="12" r="2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.5v5.5c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6z"/><path d="M9 12l2.2 2.2L15 10.2"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17M15.5 14.5h2"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 1.5H5zM10 20.5h4"/></symbol>
+<symbol id="i-browser" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 9h17M6.5 7h.01M9 7h.01"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M5.5 15.5h-1v-10a1 1 0 0 1 1-1h10v1"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H19v15H7.5A2.5 2.5 0 0 0 5 20.5z"/><path d="M5 20.5A2.5 2.5 0 0 0 7.5 21H19M9 7.5h6"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="6" rx="2"/><rect x="4" y="13.5" width="16" height="6" rx="2"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></symbol>
+<symbol id="i-sign" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 17c1-2 2-2 2.5 0s1.5-1 3 0"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4.5 19.5h15M7.5 16v-4M12 16V8M16.5 16v-6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.7-4.5 5.5-4.5s4.9 1.5 5.5 4.5M15.5 5.8a3 3 0 0 1 0 5.4M17.5 14.8c1.6.6 2.6 2 3 4.2"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v10M14.6 9.6c-.5-.8-1.4-1.2-2.6-1.2-1.5 0-2.6.8-2.6 1.9 0 2.5 5.3 1.2 5.3 3.8 0 1.1-1.1 1.9-2.7 1.9-1.3 0-2.3-.5-2.8-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8.5v7M8.5 12h7"/></symbol>
+</defs></svg>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#101c33"/><path d="M16 6c1.9 2.2 2.8 4.6 2.8 7.4 0 3-1 5.6-2.8 7.7-1.8-2.1-2.8-4.7-2.8-7.7C13.2 10.6 14.1 8.2 16 6z" fill="#e3c675"/><circle cx="16" cy="24.6" r="2.1" fill="#b98b1e"/></svg><b>med<span>.</span>utsman.works</b></a>
+    <nav aria-label="Navigasi utama">
+      <a class="navlink" href="#cara-kerja">Cara kerja</a>
+      <a class="navlink" href="#keamanan">Keamanan data</a>
+      <a class="navlink" href="#uji-coba">Uji coba</a>
+      <a class="navlink" href="#tanya">Tanya jawab</a>
+      <a class="btn btn-primary" href="#demo">Daftar demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="utama">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="judul">
+  <svg class="rings" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="70"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="190"/></svg>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow live">Untuk klinik pratama, praktik mandiri, dan apotek</span>
+      <h1 id="judul">Pulang tepat waktu, rekam medis sudah terisi.</h1>
+      <p class="lead">Medical Assistant Utsman adalah perangkat suara kecil di meja praktik Anda. Dikte hasil pemeriksaan seperti Anda biasa bicara, lalu Utsman menyusun draf SOAP dan saran kode ICD-10 untuk Anda periksa dan simpan ke rekam medis elektronik (RME) yang sudah dipakai klinik.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#demo">Daftar demo 15 menit di klinik saya</a>
+        <a class="btn btn-ghost js-wa" href="#demo" data-msg="Halo, saya ingin bertanya tentang Medical Assistant Utsman untuk klinik.">Tanya lewat WhatsApp</a>
+      </div>
+      <p class="fine">Unit demo sedang kami siapkan. Pendaftar di Bandung Raya kami hubungi lebih dulu.</p>
+    </div>
+
+    <div class="device-wrap">
+    <span class="agent dev-agent" id="dev-agent"><span class="ava"><img decoding="async" src="data:image/jpeg;base64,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" alt="Utsman, agen AI utsman.works" width="44" height="44"></span><span class="agent-t"><b>Utsman</b><small id="dev-state">Draf siap diperiksa</small></span></span>
+    <div class="device" role="img" aria-label="Ilustrasi perangkat meja praktik: layar menampilkan draf SOAP hasil dikte dengan tombol Simpan dan Ubah, di bawahnya tombol fisik untuk mulai dikte.">
+      <div class="screen" aria-hidden="true">
+        <div class="row"><span class="rec"><i></i> <span id="rec-text">Dikte selesai · 14 detik</span></span><span>Contoh kasus</span></div>
+        <div class="soap">
+          <b>S</b><span>Demam 3 hari, batuk berdahak, nyeri telan.</span>
+          <b>O</b><span>T 38,4°C, faring hiperemis, ronki (−).</span>
+          <b>A</b><span>Faringitis akut.</span>
+          <b>P</b><span>Paracetamol 3×500 mg, <span class="flag">Amoksisilin 3×500 mg</span> 5 hari. Kontrol 3 hari.</span>
+        </div>
+        <div class="icd">Saran ICD-10: J02.9 · Tindakan: konsultasi umum</div>
+        <div class="screen-ok"><span class="edit">Ubah</span><span class="ok">Oke, simpan</span></div>
+      </div>
+      <div class="device-btns" aria-hidden="true">
+        <div><div class="hw-btn"></div><div class="hw-label">Ulang</div></div>
+        <div><div class="hw-btn main"></div><div class="hw-label">Tekan &amp; bicara</div></div>
+        <div><div class="hw-btn"></div><div class="hw-label">Simpan</div></div>
+      </div>
+    </div>
+    <p class="fine dev-cap">Ilustrasi tampilan perangkat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MASALAH -->
+<section class="alt" aria-labelledby="masalah">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="masalah">Pasien sudah pulang, pekerjaan Anda belum.</h2>
+      <p class="muted">Tiga pekerjaan yang tersisa setelah antrean sore habis:</p>
+    </div>
+    <div class="pains">
+      <div class="pain"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-moon"/></svg></span><h3>Lembur mengetik RME</h3><p>Puluhan catatan pemeriksaan diketik ulang setelah praktik, sering sampai di rumah.</p></div>
+      <div class="pain"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-wallet"/></svg></span><h3>Tindakan tidak tertagih</h3><p>Tindakan dan bahan habis pakai tidak sampai ke kasir karena lupa dicatat.</p></div>
+      <div class="pain"><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-bell"/></svg></span><h3>Pasien kontrol tidak kembali</h3><p>Pasien obat rutin lupa jadwal kontrol dan tidak menebus obat lagi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja" aria-labelledby="cara">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="cara">Empat langkah, di meja yang sama.</h2>
+      <p class="muted">Alur praktik Anda tetap. Yang hilang hanya bagian mengetik.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg></span><h3>Dikte</h3><p>Tekan tombol, sebutkan hasil pemeriksaan dalam bahasa sehari-hari. Boleh campur istilah medis dan singkatan.</p></li>
+      <li><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-doc-check"/></svg></span><h3>Periksa</h3><p>Draf SOAP, saran ICD-10, dan daftar tindakan muncul di layar. Ubah bila perlu.</p></li>
+      <li><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-save"/></svg></span><h3>Simpan</h3><p>Setelah Anda setujui, data diisikan ke RME klinik dan rincian tindakan muncul di meja kasir atau apotek.</p></li>
+      <li><span class="ico"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Pasien dapat WhatsApp</h3><p>Aturan minum obat, jadwal kontrol, dan pengingat isi ulang obat rutin terkirim otomatis.</p></li>
+    </ol>
+    <p class="callout">Tidak ada yang masuk ke rekam medis sebelum Anda setujui.</p>
+  </div>
+</section>
+
+<!-- TANPA GANTI SISTEM -->
+<section class="alt" aria-labelledby="rme">
+  <div class="wrap split">
+    <div>
+      <h2 id="rme">Tetap pakai RME yang sekarang.</h2>
+      <p class="muted">Sistem mengisi formulir di RME berbasis web Anda secara otomatis, seperti staf yang mengetik untuk Anda. Data tetap di RME Anda, dan staf bekerja di layar yang sama seperti kemarin.</p>
+      <svg class="illo" viewBox="0 0 220 132" width="220" height="132" aria-hidden="true"><rect x="14" y="100" width="192" height="8" rx="4" fill="#101c33" opacity=".1"/><rect x="30" y="16" width="160" height="82" rx="9" fill="#fff" stroke="#e3ddd0"/><path d="M30 31h160" stroke="#e3ddd0"/><circle cx="40" cy="23.5" r="2.2" fill="#c3cbd8"/><circle cx="47" cy="23.5" r="2.2" fill="#c3cbd8"/><circle cx="54" cy="23.5" r="2.2" fill="#c3cbd8"/><rect x="42" y="38" width="34" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="42" y="46" width="136" height="13" rx="4.5" fill="#f6efdd" stroke="#e3c675"/><rect x="48" y="50" width="62" height="5" rx="2.5" fill="#101c33" opacity=".75"/><rect x="113" y="48.5" width="2.2" height="8" rx="1" fill="#b98b1e" class="pulse"/><rect x="42" y="66" width="26" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="42" y="74" width="136" height="13" rx="4.5" fill="#fff" stroke="#e3ddd0"/><rect x="48" y="78" width="40" height="5" rx="2.5" fill="#c3cbd8"/></svg>
+    </div>
+    <ul class="checks icons">
+      <li><svg class="i" aria-hidden="true"><use href="#i-browser"/></svg>Bekerja lewat browser, termasuk untuk RME yang tidak bisa disambungkan ke aplikasi lain</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Opsi salin-tempel satu klik bila pengisian otomatis belum memungkinkan</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-clipboard"/></svg>Dasbor rekam medis sederhana untuk praktik yang belum memakai RME</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-book"/></svg>Kamus singkatan dan nama obat disesuaikan dengan klinik Anda di minggu pertama</li>
+    </ul>
+  </div>
+</section>
+
+<!-- KEAMANAN -->
+<section id="keamanan" aria-labelledby="aman">
+  <div class="wrap split">
+    <div>
+      <h2 id="aman">Data pasien dijaga sejak suara direkam.</h2>
+      <p class="muted">Dirancang dengan mengacu pada UU Pelindungan Data Pribadi No. 27/2022 dan Permenkes No. 24/2022 tentang Rekam Medis.</p>
+      <p class="muted">Perangkat hanya merekam suara saat tombol ditekan. Tidak ada kamera.</p>
+      <svg class="illo w" viewBox="0 0 220 132" width="220" height="132" aria-hidden="true"><rect x="14" y="100" width="192" height="8" rx="4" fill="#101c33" opacity=".1"/><g fill="#b98b1e"><rect x="22" y="55" width="4.5" height="14" rx="2.2" class="pulse"/><rect x="31" y="48" width="4.5" height="28" rx="2.2" class="pulse p2"/><rect x="40" y="42" width="4.5" height="40" rx="2.2" class="pulse p3"/><rect x="49" y="51" width="4.5" height="22" rx="2.2" class="pulse p2"/><rect x="58" y="56" width="4.5" height="12" rx="2.2" class="pulse"/></g><path d="M70 62h10m-4.5-4.5L80 62l-4.5 4.5" fill="none" stroke="#b98b1e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M112 26l25 9v19c0 15-9.5 27-25 33-15.5-6-25-18-25-33V35z" fill="#101c33"/><path d="M101 58l7.5 7.5L123 51" fill="none" stroke="#e3c675" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M144 62h10m-4.5-4.5L154 62l-4.5 4.5" fill="none" stroke="#b98b1e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="162" y="28" width="44" height="66" rx="7" fill="#fff" stroke="#e3ddd0"/><rect x="170" y="38" width="28" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="170" y="48" width="22" height="7" rx="3.5" fill="#101c33"/><rect x="170" y="61" width="28" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="170" y="71" width="18" height="4.5" rx="2.2" fill="#c3cbd8"/><rect x="170" y="81" width="24" height="4.5" rx="2.2" fill="#c3cbd8"/></svg>
+    </div>
+    <ul class="checks icons">
+      <li><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg>Rekaman suara dihapus begitu selesai diubah jadi teks.</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-mask"/></svg>Nama pasien, NIK, dan nomor telepon disamarkan sebelum teks diproses AI.</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-server"/></svg>Data tiap klinik terpisah, diproses di server wilayah Indonesia/Singapura.</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Penyedia AI terikat kontrak untuk tidak menyimpan data dan tidak memakainya untuk melatih model.</li>
+      <li><svg class="i" aria-hidden="true"><use href="#i-sign"/></svg>Klinik menerima Perjanjian Pemrosesan Data (DPA) tertulis.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- KASIR & APOTEK -->
+<section class="alt" aria-labelledby="kasir">
+  <div class="wrap split">
+    <div>
+      <h2 id="kasir">Tindakan sampai ke kasir, pasien diingatkan kontrol.</h2>
+      <svg class="illo" viewBox="0 0 220 132" width="220" height="132" aria-hidden="true"><rect x="14" y="100" width="192" height="8" rx="4" fill="#101c33" opacity=".1"/><rect x="30" y="20" width="64" height="78" rx="7" fill="#fff" stroke="#e3ddd0"/><rect x="39" y="31" width="30" height="5.5" rx="2.7" fill="#101c33" opacity=".8"/><rect x="39" y="44" width="46" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="39" y="53" width="38" height="4.5" rx="2.2" fill="#aab4c6"/><rect x="39" y="62" width="42" height="4.5" rx="2.2" fill="#c3cbd8"/><rect x="39" y="74" width="46" height="14" rx="5" fill="#f6efdd" stroke="#e3c675"/><rect x="45" y="78.5" width="20" height="5" rx="2.5" fill="#b98b1e"/><rect x="118" y="26" width="78" height="30" rx="13" fill="#1f7a52" opacity=".88"/><rect x="130" y="38.5" width="44" height="5" rx="2.5" fill="#fff" opacity=".92"/><rect x="108" y="64" width="80" height="30" rx="13" fill="#fff" stroke="#e3ddd0"/><circle cx="124" cy="79" r="7" fill="#b98b1e" class="pulse"/><path d="M121 81v-3a3 3 0 0 1 6 0v3zM123.2 83.2h1.6" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="138" y="76.5" width="38" height="5" rx="2.5" fill="#aab4c6"/></svg>
+    </div>
+    <div>
+      <p class="muted">Tindakan dan bahan habis pakai yang Anda sebutkan saat dikte langsung tercatat di meja kasir, jadi kasir menagih dari catatan yang sama dengan rekam medis.</p>
+      <p class="muted">Di apotek atau instalasi farmasi klinik, unit kedua membantu dokumentasi PIO dan mengirim pengingat isi ulang obat kronis lewat WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- UJI COBA -->
+<section id="uji-coba" aria-labelledby="coba">
+  <div class="wrap">
+    <div class="offer split">
+      <svg class="rings" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="70"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="190"/></svg>
+      <div>
+        <h2 id="coba">Coba 7 hari di meja praktik Anda.</h2>
+        <p>Putuskan lanjut atau tidak setelah melihat angkanya sendiri. Dibuka untuk 5 klinik pertama begitu unit siap.</p>
+        <div class="cta-row"><a class="btn btn-primary" href="#demo">Daftar demo 15 menit</a></div>
+        <p class="fine">Kalau tidak lanjut, deposit dikembalikan penuh setelah perangkat kami ambil. Ketentuannya tertulis sebelum pemasangan.</p>
+      </div>
+      <ul class="checks icons">
+        <li><svg class="i" aria-hidden="true"><use href="#i-coin"/></svg>Deposit Rp1.000.000. Kami pasang perangkat dan atur daftar obat serta tarif klinik.</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Kami dampingi penyesuaian kamus singkatan dan gaya dikte Anda selama 7 hari itu.</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg>Hari ke-7: Laporan Dampak berisi menit mengetik yang dihemat dan jumlah transaksi yang tercatat.</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-wallet"/></svg>Kalau lanjut: deposit menjadi bagian dari harga perangkat Rp4.500.000 per meja, lalu langganan Rp600.000 per bulan.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="tanya" class="alt" aria-labelledby="faq">
+  <div class="wrap" style="max-width:820px">
+    <h2 id="faq">Pertanyaan yang sering muncul</h2>
+    <details><summary>Bagaimana kalau sistem salah dengar nama obat atau dosis?</summary><p>Semua draf tampil di layar dan harus Anda setujui sebelum disimpan. Dosis dan obat berisiko tinggi diberi tanda khusus. Kamus obat disesuaikan dengan klinik Anda di minggu pertama.</p></details>
+    <details><summary>Kalau Wi-Fi klinik mati?</summary><p>Perangkat pindah ke jalur SIM cadangan. Bila itu pun terputus, rekaman ditahan sementara dalam bentuk terenkripsi, dikirim saat koneksi kembali, lalu dihapus.</p></details>
+    <details><summary>RME saya tidak bisa disambungkan ke aplikasi lain. Bisa?</summary><p>Bisa. Pengisian otomatis bekerja lewat browser, seperti orang mengetik di formulir RME, jadi tidak memerlukan API. Bila belum memungkinkan, tersedia salin-tempel satu klik.</p></details>
+    <details><summary>Bahasa apa yang dipahami?</summary><p>Bahasa Indonesia sehari-hari, campur istilah medis, singkatan, serta nama obat generik dan paten.</p></details>
+    <details><summary>Berapa biayanya setelah uji coba?</summary><p>Perangkat dan pemasangan Rp4.500.000 per meja, dan deposit Rp1.000.000 sudah termasuk di dalamnya. Langganan Rp600.000 per bulan. Kalau tidak lanjut setelah 7 hari, deposit dikembalikan penuh.</p></details>
+    <details><summary>Kalau perangkat bermasalah?</summary><p>Admin klinik mendapat jalur dukungan WhatsApp khusus, dan unit yang bermasalah kami ganti.</p></details>
+  </div>
+</section>
+
+<!-- FORM DEMO -->
+<section id="demo" aria-labelledby="judul-demo">
+  <div class="wrap split">
+    <div>
+      <h2 id="judul-demo">Lihat sendiri di meja Anda, 15 menit.</h2>
+      <p class="muted">Kami datang ke klinik, Anda coba dikte satu kasus, dan lihat drafnya tersusun di layar.</p>
+      <p class="muted">Unit demo sedang kami siapkan. Isi formulir ini, lalu pesan Anda terbuka di WhatsApp untuk dikirim ke kami. Begitu jadwal kunjungan dibuka, pendaftar kami hubungi lebih dulu.</p>
+    </div>
+    <form class="form-card" id="form-demo" novalidate>
+      <div class="field"><label for="f-nama">Nama dokter</label><input id="f-nama" name="nama" autocomplete="name" required></div>
+      <div class="field"><label for="f-klinik">Nama klinik / praktik / apotek</label><input id="f-klinik" name="klinik" autocomplete="organization" required></div>
+      <div class="field"><label for="f-kota">Kota atau kecamatan</label><input id="f-kota" name="kota" placeholder="mis. Cimahi" required></div>
+      <div class="field"><label for="f-rme">RME yang dipakai <small>(boleh dikosongkan)</small></label><input id="f-rme" name="rme"></div>
+      <p class="err" id="f-err" role="alert">Mohon isi nama, klinik, dan kota.</p>
+      <button class="btn btn-primary" type="submit">Kirim lewat WhatsApp</button>
+      <p class="fine" style="margin-top:12px">Data ini hanya dipakai untuk menghubungi Anda soal demo. <a href="kebijakan-privasi.html">Kebijakan privasi</a>.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="fl"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#101c33"/><path d="M16 6c1.9 2.2 2.8 4.6 2.8 7.4 0 3-1 5.6-2.8 7.7-1.8-2.1-2.8-4.7-2.8-7.7C13.2 10.6 14.1 8.2 16 6z" fill="#e3c675"/><circle cx="16" cy="24.6" r="2.1" fill="#b98b1e"/></svg>© 2026 utsman.works</span>
+    <nav aria-label="Tautan footer">
+      <a href="https://utsman.works/">Medical Assistant Utsman, bagian dari studio utsman.works</a>
+      <a href="kebijakan-privasi.html">Kebijakan privasi</a>
+      <a href="mailto:halo@utsman.works">halo@utsman.works</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="btn btn-primary mcta" href="#demo">Daftar demo 15 menit</a>
+
+<script>
+/* GANTI dengan nomor WhatsApp bisnis, format internasional tanpa + atau spasi, mis. 6281234567890 */
+var WA_NUMBER = "6281315566687";
+
+function waLink(text){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text); }
+
+document.querySelectorAll(".js-wa").forEach(function(a){
+  a.setAttribute("href", waLink(a.dataset.msg));
+  a.setAttribute("target", "_blank");
+  a.setAttribute("rel", "noopener");
+});
+
+document.getElementById("form-demo").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = e.target, err = document.getElementById("f-err");
+  var nama = f.nama.value.trim(), klinik = f.klinik.value.trim(), kota = f.kota.value.trim(), rme = f.rme.value.trim();
+  if(!nama || !klinik || !kota){ err.style.display = "block"; return; }
+  err.style.display = "none";
+  var msg = "Halo, saya ingin daftar demo 15 menit Medical Assistant Utsman.\n\nNama: " + nama + "\nKlinik: " + klinik + "\nKota: " + kota + (rme ? "\nRME: " + rme : "");
+  window.open(waLink(msg), "_blank", "noopener");
+});
+
+/* v4: animasi perangkat, muncul saat digulir, garis kemajuan */
+(function(){
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var bar = document.getElementById("progress");
+  function onScroll(){ var h = document.documentElement.scrollHeight - innerHeight; bar.style.width = (h > 0 ? scrollY / h * 100 : 0) + "%"; }
+  addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  if(reduce || !("IntersectionObserver" in window)) return;
+
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".section-head, .pain, .steps li, .split > *, .offer, .callout").forEach(function(el){
+    if(el.closest(".hero") || el.closest(".offer") && !el.classList.contains("offer")) return;
+    el.classList.add("reveal"); io.observe(el);
+  });
+
+  var dev = document.querySelector(".device"); if(!dev) return;
+  var rec = document.getElementById("rec-text"), main = dev.querySelector(".hw-btn.main");
+  var da = document.getElementById("dev-agent"), ds = document.getElementById("dev-state");
+  var parts = [], soap = dev.querySelectorAll(".soap > *");
+  for(var i = 0; i < soap.length; i += 2) parts.push([soap[i], soap[i+1]]);
+  parts.push([dev.querySelector(".icd")]); parts.push([dev.querySelector(".screen-ok")]);
+  function wait(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+  async function play(){
+    parts.forEach(function(g){ g.forEach(function(el){ el.classList.add("hid"); }); });
+    main.classList.add("pulse"); da.classList.add("listening"); ds.textContent = "Mendengarkan\u2026";
+    for(var s = 0; s <= 14; s++){ rec.textContent = "Mendengarkan\u2026 " + s + " detik"; await wait(150); }
+    main.classList.remove("pulse"); rec.textContent = "Dikte selesai \u00b7 14 detik"; da.classList.remove("listening"); ds.textContent = "Menyusun draf\u2026";
+    for(var j = 0; j < parts.length; j++){ await wait(380); parts[j].forEach(function(el){ el.classList.remove("hid"); }); }
+    ds.textContent = "Draf siap diperiksa";
+  }
+  new IntersectionObserver(function(es, o){ if(es[0].isIntersecting){ o.disconnect(); play(); } }, {threshold:.5}).observe(dev);
+})();
+</script>
+</body>
+</html>
