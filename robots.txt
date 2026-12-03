@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://utsman.works/sitemap.xml
 Sitemap: https://utsman.works/blog/sitemap.xml
+Sitemap: https://utsman.works/cuan-via-produk-digital/sitemap.xml
