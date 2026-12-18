@@ -1,0 +1,12 @@
+services:
+  utsman-id:
+    build: .
+    image: utsman-id:latest
+    container_name: utsman-id
+    restart: unless-stopped
+    networks:
+      - webnet
+
+networks:
+  webnet:
+    external: true

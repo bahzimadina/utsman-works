@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T11:10:32.149036+00:00",
+  "title": "Design System: utsman.id",
+  "extensions": {
+    "colorMeta": {
+      "cream": {
+        "role": "neutral",
+        "displayName": "Krem",
+        "canonical": "#FBF8F2",
+        "oklch": "oklch(98.0% 0.009 85)",
+        "tonalRamp": [
+          "#0D0B07",
+          "#282622",
+          "#474540",
+          "#686661",
+          "#8B8983",
+          "#B0AEA8",
+          "#D3D1CB",
+          "#F1EEE8"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#F6EFDD",
+        "oklch": "oklch(95.3% 0.025 89)",
+        "tonalRamp": [
+          "#0D0B06",
+          "#2A261E",
+          "#494539",
+          "#6B6657",
+          "#8E897A",
+          "#B3AEA1",
+          "#D5D1C6",
+          "#F2EEE5"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Kertas",
+        "canonical": "#FFFDF8",
+        "oklch": "oklch(99.4% 0.007 89)",
+        "tonalRamp": [
+          "#0C0B08",
+          "#282623",
+          "#464541",
+          "#686662",
+          "#8B8984",
+          "#B0AEA9",
+          "#D3D1CC",
+          "#F0EEE9"
+        ]
+      },
+      "folder-1": {
+        "role": "neutral",
+        "displayName": "Map 1",
+        "canonical": "#EFE2C2",
+        "oklch": "oklch(91.5% 0.044 89)",
+        "tonalRamp": [
+          "#0F0B03",
+          "#2C2616",
+          "#4D442F",
+          "#70654A",
+          "#93886E",
+          "#B6AD97",
+          "#D8D0BE",
+          "#F4EEDE"
+        ]
+      },
+      "folder-2": {
+        "role": "neutral",
+        "displayName": "Map 2",
+        "canonical": "#F3E8CC",
+        "oklch": "oklch(93.2% 0.039 89)",
+        "tonalRamp": [
+          "#0E0B03",
+          "#2B2618",
+          "#4C4432",
+          "#6F654E",
+          "#928972",
+          "#B5AD9A",
+          "#D7D1C0",
+          "#F3EEE0"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Garis",
+        "canonical": "#E9DDBF",
+        "oklch": "oklch(89.9% 0.042 89)",
+        "tonalRamp": [
+          "#0F0B03",
+          "#2C2617",
+          "#4C4430",
+          "#6F654C",
+          "#928870",
+          "#B6AD98",
+          "#D8D1BF",
+          "#F4EEDF"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Garis Lembut",
+        "canonical": "#F0E6CF",
+        "oklch": "oklch(92.7% 0.032 87)",
+        "tonalRamp": [
+          "#0E0B05",
+          "#2B261B",
+          "#4B4435",
+          "#6E6552",
+          "#918876",
+          "#B4AD9D",
+          "#D6D0C3",
+          "#F3EEE3"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Emas Arsip",
+        "canonical": "#B98B1E",
+        "oklch": "oklch(66.4% 0.128 83)",
+        "tonalRamp": [
+          "#170700",
+          "#392100",
+          "#5F3E00",
+          "#875E00",
+          "#AB8227",
+          "#CBA965",
+          "#EACD97",
+          "#FFECBF"
+        ]
+      },
+      "gold-deep": {
+        "role": "primary",
+        "displayName": "Emas Tua",
+        "canonical": "#8A6510",
+        "oklch": "oklch(53.1% 0.104 82)",
+        "tonalRamp": [
+          "#150800",
+          "#362200",
+          "#5B4000",
+          "#825F11",
+          "#A58342",
+          "#C7AA75",
+          "#E6CEA2",
+          "#FFECC8"
+        ]
+      },
+      "gold-press": {
+        "role": "primary",
+        "displayName": "Emas Tekan",
+        "canonical": "#735409",
+        "oklch": "oklch(46.7% 0.092 83)",
+        "tonalRamp": [
+          "#140800",
+          "#342300",
+          "#58410C",
+          "#7F6122",
+          "#A2854C",
+          "#C4AA7C",
+          "#E3CEA8",
+          "#FEECCD"
+        ]
+      },
+      "gold-text": {
+        "role": "primary",
+        "displayName": "Teks Emas",
+        "canonical": "#7A5B0E",
+        "oklch": "oklch(49.0% 0.095 84)",
+        "tonalRamp": [
+          "#140800",
+          "#342300",
+          "#584107",
+          "#7F611E",
+          "#A28549",
+          "#C3AB7A",
+          "#E3CFA6",
+          "#FEEDCC"
+        ]
+      },
+      "gold-soft": {
+        "role": "primary",
+        "displayName": "Emas Muda",
+        "canonical": "#E3C675",
+        "oklch": "oklch(83.4% 0.106 90)",
+        "tonalRamp": [
+          "#130900",
+          "#332400",
+          "#564200",
+          "#7C630B",
+          "#9F8740",
+          "#C1AC73",
+          "#E1D0A1",
+          "#FCEEC8"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#1C1917",
+        "oklch": "oklch(21.6% 0.006 56)",
+        "tonalRamp": [
+          "#0D0B09",
+          "#292624",
+          "#484442",
+          "#696563",
+          "#8C8886",
+          "#B1ADAA",
+          "#D4D0CD",
+          "#F2EDEB"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Tinta 2",
+        "canonical": "#4F4A44",
+        "oklch": "oklch(41.2% 0.012 72)",
+        "tonalRamp": [
+          "#0E0A06",
+          "#2A2620",
+          "#49443E",
+          "#6A655F",
+          "#8E8881",
+          "#B3ADA6",
+          "#D6D0C9",
+          "#F4EDE6"
+        ]
+      },
+      "navy": {
+        "role": "secondary",
+        "displayName": "Biru Tua",
+        "canonical": "#142033",
+        "oklch": "oklch(24.3% 0.040 259)",
+        "tonalRamp": [
+          "#070B14",
+          "#1F2733",
+          "#3B4657",
+          "#59677C",
+          "#7C8AA0",
+          "#A3AFC1",
+          "#C8D2E1",
+          "#E7EFFC"
+        ]
+      },
+      "navy-2": {
+        "role": "secondary",
+        "displayName": "Biru Tua 2",
+        "canonical": "#1E2D45",
+        "oklch": "oklch(29.6% 0.048 260)",
+        "tonalRamp": [
+          "#060B15",
+          "#1D2736",
+          "#39465A",
+          "#576781",
+          "#7A8AA4",
+          "#A1AFC5",
+          "#C6D2E5",
+          "#E5EFFF"
+        ]
+      },
+      "on-navy": {
+        "role": "secondary",
+        "displayName": "Krem di Biru",
+        "canonical": "#F3EEE4",
+        "oklch": "oklch(95.0% 0.014 85)",
+        "tonalRamp": [
+          "#0E0B05",
+          "#2A261F",
+          "#49453C",
+          "#6A665D",
+          "#8D8980",
+          "#B2ADA4",
+          "#D5D0C7",
+          "#F3EEE4"
+        ]
+      },
+      "on-navy-2": {
+        "role": "secondary",
+        "displayName": "Krem di Biru 2",
+        "canonical": "#C9C2B4",
+        "oklch": "oklch(81.6% 0.021 85)",
+        "tonalRamp": [
+          "#0D0B07",
+          "#29261F",
+          "#49443B",
+          "#6B655A",
+          "#8E887D",
+          "#B2ADA3",
+          "#D5D0C8",
+          "#F2EEE7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Judul hero saja, boleh memuat foto Utsman di dalam baris."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Judul bagian dan judul penutup."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Judul rekam jejak, langkah, dokumen, nama jalur di tab kartu, tab map, FAQ."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Kalimat asli pengguna di dalam map."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraf, angka tabular."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Label dt (termasuk Masalahnya), tab rekam jejak, petunjuk tab. Huruf kalimat biasa."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Semua tombol pil."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-lift",
+        "value": "0 2px 4px rgba(122,91,14,.08),0 24px 56px rgba(122,91,14,.14)",
+        "purpose": "Map depan, kartu jalur hover/terpilih, foto alat."
+      },
+      {
+        "name": "button-gold",
+        "value": "0 1px 2px rgba(122,91,14,.25),0 8px 20px rgba(185,139,30,.25)",
+        "purpose": "Tombol emas saja."
+      },
+      {
+        "name": "back-edge",
+        "value": "0 -6px 18px -12px rgba(122,91,14,.3)",
+        "purpose": "Tepi atas dua lembar map belakang."
+      },
+      {
+        "name": "photo-ring",
+        "value": "0 0 0 2px #FBF8F2,0 0 0 3.5px #B98B1E",
+        "purpose": "Cincin emas potret Utsman (di biru tua: 4px navy, 6px gold)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Satu easing untuk semua gerak."
+      },
+      {
+        "name": "duration-link",
+        "value": "0.25s",
+        "purpose": "Hover tautan nav dan rekam jejak."
+      },
+      {
+        "name": "duration-button",
+        "value": "0.3s",
+        "purpose": "Tombol dan garis nav."
+      },
+      {
+        "name": "duration-card",
+        "value": "0.4s-0.45s",
+        "purpose": "Kartu jalur dan tabnya."
+      },
+      {
+        "name": "duration-layer",
+        "value": "0.5s",
+        "purpose": "Tab map berpindah lapisan."
+      },
+      {
+        "name": "duration-stamp",
+        "value": "0.5s",
+        "purpose": "Stempel disetujui."
+      },
+      {
+        "name": "mapIn",
+        "value": "0.6s opacity 0, translateY 14px, blur 4px",
+        "purpose": "Panel map masuk saat ganti tab."
+      },
+      {
+        "name": "rowIn",
+        "value": "0.35s translateX -6px, stagger lines 0.05s-0.2s, steps 0.1s-0.3s",
+        "purpose": "Baris dokumen dan langkah."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation none, transition none, scroll-behavior auto",
+        "purpose": "prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "960px"
+      },
+      {
+        "name": "sm",
+        "value": "720px"
+      }
+    ],
+    "focus": {
+      "value": "2.5px solid #8A6510, offset 3px",
+      "onNavy": "#E3C675"
+    },
+    "tracking": {
+      "waNumber": "6281315566687",
+      "linkAttr": "data-wa",
+      "trackAttr": "data-track",
+      "event": "{event:'cta_click',cta,segment}",
+      "sinks": [
+        "window.dataLayer",
+        "window.plausible('CTA',{props})"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Tombol Emas",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Aksi utama per bagian dan CTA segmen WhatsApp.",
+      "html": "<a class=\"ds-btn ds-btn-gold\" href=\"#\" data-wa=\"organisasi\" data-track=\"jalur_organisasi\">Diskusikan kebutuhan tim</a>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Inter,ui-sans-serif,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-btn-gold{background:var(--gold-deep);color:#fff;box-shadow:0 1px 2px rgba(122,91,14,.25),0 8px 20px rgba(185,139,30,.25)}.ds-btn-gold:hover{background:var(--gold-press)}"
+    },
+    {
+      "name": "Tombol Tinta",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Mulai diskusi di nav dan Setujui di map.",
+      "html": "<button class=\"ds-btn ds-btn-ink\" type=\"button\">Setujui dan bagikan</button>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Inter,ui-sans-serif,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-btn-ink{background:var(--ink);color:#fff}.ds-btn-ink:hover{background:#38332E}.ds-btn-ink[disabled]{background:#5C564F;cursor:default}"
+    },
+    {
+      "name": "Tombol Garis",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Aksi kedua di hero.",
+      "html": "<a class=\"ds-btn ds-btn-line\" href=\"#\">Lihat rekam jejak</a>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Inter,ui-sans-serif,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-btn-line{background:transparent;border-color:var(--gold-soft);color:var(--ink)}.ds-btn-line:hover{background:var(--wash);border-color:var(--gold)}"
+    },
+    {
+      "name": "Tombol Krem",
+      "kind": "button",
+      "refersTo": "button-cream",
+      "description": "CTA kedua dan ketiga di atas pita biru tua.",
+      "html": "<div style=\"background:#142033;padding:24px\"><a class=\"ds-btn ds-btn-cream\" href=\"#\">Akses pribadi</a></div>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Inter,ui-sans-serif,system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background-color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-btn-cream{background:var(--on-navy);color:var(--navy)}.ds-btn-cream:hover{background:#fff}.ds-btn-cream:focus-visible{outline-color:var(--gold-soft)}"
+    },
+    {
+      "name": "Nav Brand",
+      "kind": "nav",
+      "refersTo": "brand",
+      "description": "Avatar bundar bercincin emas dan wordmark utsman.id.",
+      "html": "<a class=\"ds-brand\" href=\"#\"><span class=\"ds-face\"></span><span>utsman<b>.id</b></span></a>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 21px/1 'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;letter-spacing:-.02em}.ds-brand b{color:var(--gold-deep)}.ds-face{width:36px;height:36px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 2px var(--cream),0 0 0 3.5px var(--gold)}.ds-brand:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Lemari Map",
+      "kind": "custom",
+      "refersTo": "folder-tab",
+      "description": "Tumpukan tiga lembar; tab per lapisan (data-layer 0/1/2).",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-ftab\" role=\"tab\" aria-selected=\"false\" data-layer=\"1\"><span class=\"ds-ftab-n\">Perusahaan</span></button><button class=\"ds-ftab\" role=\"tab\" aria-selected=\"true\" data-layer=\"0\"><span class=\"ds-ftab-n\">Organisasi</span></button><button class=\"ds-ftab\" role=\"tab\" aria-selected=\"false\" data-layer=\"2\"><span class=\"ds-ftab-n\">Pribadi</span></button></div><div class=\"ds-stack\"><span class=\"ds-back ds-back2\"></span><span class=\"ds-back ds-back1\"></span><div class=\"ds-folder\">Isi map</div></div>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:40px 24px 0}.ds-stack{position:relative}.ds-back{position:absolute;left:0;right:0;bottom:0;border-radius:24px;box-shadow:0 -6px 18px -12px rgba(122,91,14,.3)}.ds-back1{top:-20px;background:var(--folder-2);z-index:3}.ds-back2{top:-40px;background:var(--folder-1);z-index:1}.ds-ftab{appearance:none;border:0;cursor:pointer;text-align:left;font:inherit;color:var(--ink);position:relative;border-radius:14px 14px 0 0;padding:12px 20px 14px;transition:transform .5s var(--ease),background-color .45s var(--ease)}.ds-ftab[data-layer='2']{z-index:2;transform:translateY(-40px);background:var(--folder-1)}.ds-ftab[data-layer='1']{z-index:4;transform:translateY(-20px);background:var(--folder-2)}.ds-ftab[data-layer='0']{z-index:6;background:var(--paper)}.ds-ftab[data-layer='1']:hover{transform:translateY(-24px)}.ds-ftab[data-layer='2']:hover{transform:translateY(-44px)}.ds-ftab:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-ftab-n{font:600 19px/1.2 'Bricolage Grotesque',ui-sans-serif,sans-serif}.ds-ftab[aria-selected=true] .ds-ftab-n{color:var(--gold-text)}.ds-folder{position:relative;z-index:5;background:var(--paper);border-radius:24px;padding:32px;box-shadow:0 2px 4px rgba(122,91,14,.08),0 24px 56px rgba(122,91,14,.14)}"
+    },
+    {
+      "name": "Kartu Jalur",
+      "kind": "card",
+      "refersTo": "lane",
+      "description": "Kartu segmen dengan tab nama + avatar, baris Masalahnya, CTA WhatsApp.",
+      "html": "<article class=\"ds-lane\"><h3 class=\"ds-lane-tab\"><span class=\"ds-lane-face\"></span>Organisasi</h3><dl class=\"ds-rows\"><div class=\"ds-pain\"><dt>Masalahnya</dt><dd>Alatnya terlalu rumit untuk pengurus yang bergilir.</dd></div><div><dt>Keluaran</dt><dd>Jadwal, laporan berkala, arsip yang mudah dicari</dd></div></dl><a class=\"ds-lane-cta\" href=\"#\" data-wa=\"organisasi\" data-track=\"jalur_organisasi\">Diskusikan kebutuhan tim</a></article>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-lane{position:relative;margin-top:46px;background:var(--paper);border:1px solid var(--line);border-radius:0 24px 24px 24px;padding:32px;font:400 17px/1.6 Inter,ui-sans-serif,sans-serif;color:var(--ink);transition:box-shadow .4s var(--ease),border-color .4s var(--ease)}.ds-lane:hover{box-shadow:0 2px 4px rgba(122,91,14,.08),0 24px 56px rgba(122,91,14,.14);border-color:var(--gold-soft)}.ds-lane-tab{position:absolute;left:-1px;top:-45px;height:46px;margin:0;display:flex;align-items:center;gap:10px;padding:0 20px;background:var(--paper);border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;font:600 21px/1 'Bricolage Grotesque',ui-sans-serif,sans-serif;letter-spacing:-.02em;transition:border-color .4s var(--ease)}.ds-lane:hover .ds-lane-tab{border-color:var(--gold-soft)}.ds-lane-face{width:26px;height:26px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 1.5px var(--paper),0 0 0 3px var(--gold)}.ds-rows{margin:0 0 24px}.ds-rows div{padding:14px 0;border-top:1px solid var(--line-soft)}.ds-rows div:first-child{border-top:0;padding-top:0}.ds-rows dt{font-size:13px;font-weight:600;color:var(--gold-text)}.ds-rows dd{margin:4px 0 0;font-size:16px;line-height:1.5}.ds-pain dd{color:var(--ink-2)}.ds-lane-cta{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:var(--gold-deep);color:#fff;font:600 16px/1 Inter,ui-sans-serif,sans-serif;text-decoration:none;transition:background-color .3s var(--ease)}.ds-lane-cta:hover{background:var(--gold-press)}.ds-lane-cta:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}"
+    },
+    {
+      "name": "Dokumen dan Stempel",
+      "kind": "card",
+      "refersTo": "document",
+      "description": "Lembar keluaran agen dengan stempel status.",
+      "html": "<div class=\"ds-doc\"><div class=\"ds-doc-h\"><h2>Laporan kas pekan ini</h2><span class=\"ds-stamp\">Menunggu persetujuan</span></div><ul class=\"ds-lines\"><li><span>Infaq Jumat</span><b>Rp 1.500.000</b></li><li><span>Penyaluran</span><b>Sembako, Minggu 09.00</b></li></ul></div>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-doc{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:#fff;font:400 17px/1.6 Inter,ui-sans-serif,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}.ds-doc-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.ds-doc-h h2{margin:0;font:600 21px/1.3 'Bricolage Grotesque',ui-sans-serif,sans-serif;letter-spacing:-.02em}.ds-stamp{display:inline-flex;padding:5px 12px;border:1.5px solid var(--gold);border-radius:8px;color:var(--gold-text);font-size:12.5px;font-weight:600;letter-spacing:.02em;transition:background-color .5s var(--ease),transform .5s var(--ease)}.ds-stamp:hover{background:var(--gold-deep);border-color:var(--gold-deep);color:#fff;transform:rotate(-3deg) scale(1.04)}.ds-lines{list-style:none;margin:14px 0 0;padding:0}.ds-lines li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line-soft);font-size:15.5px}.ds-lines span{color:var(--ink-2)}.ds-lines b{font-weight:600}"
+    },
+    {
+      "name": "Langkah Agen",
+      "kind": "custom",
+      "refersTo": "steps",
+      "description": "Daftar langkah kerja dengan titik emas dan garis penghubung.",
+      "html": "<ol class=\"ds-steps\"><li class=\"is-done\">Suara jadi tulisan, rekaman dihapus</li><li class=\"is-done\">Laporan dan notulen disusun</li><li class=\"is-now\">Menunggu persetujuan ketua</li></ol>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-steps{list-style:none;margin:0;padding:0;font:400 15px/1.45 Inter,ui-sans-serif,sans-serif;color:var(--ink)}.ds-steps li{position:relative;padding:0 0 18px 30px}.ds-steps li:last-child{padding-bottom:0}.ds-steps li::before{content:'';position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid var(--gold);background:var(--cream);box-sizing:border-box}.ds-steps li:not(:last-child)::after{content:'';position:absolute;left:7px;top:22px;bottom:2px;width:2px;background:var(--line)}.ds-steps li.is-done::before{background:var(--gold)}.ds-steps li.is-now{font-weight:600}.ds-steps li.is-now::before{box-shadow:0 0 0 4px rgba(185,139,30,.18)}"
+    },
+    {
+      "name": "Rekam Jejak",
+      "kind": "card",
+      "refersTo": "record",
+      "description": "Kartu klien nyata dengan tab map di kiri atas.",
+      "html": "<div class=\"ds-rec\"><span class=\"ds-rec-tab\">Organisasi · DKM masjid</span><div><h3>Al-Hikmah PCV</h3><p>Tata kelola informasi dan dokumentasi kegiatan.</p></div><a class=\"ds-rec-link\" href=\"#\">alhikmah-pcv.org<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 11 11 5M6 5h5v5\"/></svg></a></div>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-rec{position:relative;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;margin-top:30px;background:var(--paper);border:1px solid var(--line);border-radius:0 24px 24px 24px;padding:32px;font:400 17px/1.6 Inter,ui-sans-serif,sans-serif;color:var(--ink)}.ds-rec h3{margin:0;font:600 22px/1.3 'Bricolage Grotesque',ui-sans-serif,sans-serif;letter-spacing:-.02em}.ds-rec p{margin:6px 0 0;color:var(--ink-2)}.ds-rec-tab{position:absolute;left:-1px;top:-31px;height:32px;display:flex;align-items:center;padding:0 16px;background:var(--paper);border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;font-size:13px;font-weight:600;color:var(--gold-text)}.ds-rec-link{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:15px;padding:10px 16px;border-radius:999px;border:1px solid var(--gold-soft);color:var(--ink);text-decoration:none;transition:background-color .25s,border-color .25s}.ds-rec-link:hover{background:var(--wash);border-color:var(--gold)}.ds-rec-link:focus-visible{outline:2.5px solid var(--gold-deep);outline-offset:3px}.ds-rec-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}"
+    },
+    {
+      "name": "Pita Penutup",
+      "kind": "custom",
+      "refersTo": "close-band",
+      "description": "Penutup biru tua dengan potret dan tiga CTA segmen.",
+      "html": "<section class=\"ds-close\"><span class=\"ds-close-face\"></span><h2>Pilih satu pekerjaan yang paling menyita waktu minggu ini.</h2><div class=\"ds-acts\"><a class=\"ds-b ds-b-gold\" href=\"#\">Konsultasi perusahaan</a><a class=\"ds-b ds-b-cream\" href=\"#\">Akses pribadi</a></div></section>",
+      "css": ":root{--cream:#FBF8F2;--wash:#F6EFDD;--paper:#FFFDF8;--folder-1:#EFE2C2;--line:#E9DDBF;--line-soft:#F0E6CF;--gold:#B98B1E;--gold-deep:#8A6510;--gold-press:#735409;--gold-text:#7A5B0E;--gold-soft:#E3C675;--ink:#1C1917;--ink-2:#4F4A44;--navy:#142033;--navy-2:#1E2D45;--on-navy:#F3EEE4;--ease:cubic-bezier(.16,1,.3,1)}.ds-close{background:radial-gradient(70% 90% at 50% 0%,var(--navy-2),var(--navy) 70%);color:var(--on-navy);padding:72px 24px;text-align:center}.ds-close-face{display:block;width:112px;height:112px;margin:0 auto;border-radius:50%;background:#2a3a55;box-shadow:0 0 0 4px var(--navy),0 0 0 6px var(--gold)}.ds-close h2{margin:32px 0 0;font:600 clamp(28px,3.6vw,44px)/1.15 'Bricolage Grotesque',ui-sans-serif,sans-serif;letter-spacing:-.03em}.ds-acts{margin-top:48px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.ds-b{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 Inter,ui-sans-serif,sans-serif;text-decoration:none;transition:background-color .3s var(--ease)}.ds-b:focus-visible{outline:2.5px solid var(--gold-soft);outline-offset:3px}.ds-b-gold{background:var(--gold-deep);color:#fff}.ds-b-gold:hover{background:var(--gold-press)}.ds-b-cream{background:var(--on-navy);color:var(--navy)}.ds-b-cream:hover{background:#fff}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Lemari Arsip Utsman",
+    "overview": "Beranda utsman.id adalah lemari arsip. Tiga map bertab mewakili tiga jalur (Perusahaan, Organisasi, Pribadi). Isinya bukan janji, tetapi berkas yang sudah disusun Utsman dan sedang menunggu persetujuan. Semua bentuk diturunkan dari benda kantor kertas: map bertab, lembar dokumen, stempel status, catatan bertanggal, dan garis langkah kerja. Sistem ini menolak default kategori AI: kotak chat di atas gradasi ungu, kisi bento, dan ikon glyph yang mengambang.\n\nNadanya kalem dan profesional, tetapi tetap terasa muda (Gen Z) lewat display grotesk yang rapat, tombol pil, dan gerak kecil yang responsif. Permukaan krem bergradasi halus ke wash emas. Emas adalah satu-satunya aksen. Biru tua hanya muncul di pita penutup dan kaki halaman, sebagai tanda halaman sudah sampai di ujung.\n\nUtsman hadir sebagai orang, bukan logo abstrak. Potret bundarnya bercincin emas di nav, di dalam baris judul, di panel agen setiap map, di tab setiap kartu jalur, dan di pita penutup. Lingkaran foto itu berfungsi seperti tanda tangan di setiap berkas.",
+    "keyCharacteristics": [
+      "Krem hangat dengan gradasi radial lembut, tidak pernah putih datar atau gelap penuh.",
+      "Emas sebagai satu aksen: tombol utama, teks penanda, stempel, cincin foto, titik langkah.",
+      "Map, tab, dan lembar dokumen sebagai bahasa bentuk utama.",
+      "Potret Utsman bundar bercincin emas sebagai identitas di setiap titik penting.",
+      "Bricolage Grotesque untuk judul, Inter untuk badan, angka tabular di seluruh halaman.",
+      "Setiap CTA membuka WhatsApp dengan pesan terisi sesuai segmen."
+    ],
+    "rules": [
+      {
+        "name": "The One Gold Rule",
+        "body": "Emas adalah satu-satunya warna aksen. Tidak ada hijau sukses, merah peringatan, atau warna segmen. Status \"disetujui\" pun tetap emas, hanya berubah dari garis ke isi.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold Text Rule",
+        "body": "Teks beraksen selalu memakai Teks Emas (#7A5B0E), bukan Emas Arsip (#B98B1E), supaya kontras di atas krem tetap lolos AA.",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Ending Rule",
+        "body": "Biru tua hanya untuk penutup dan kaki halaman. Di tengah halaman, permukaan selalu krem, wash, atau kertas.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Eyebrow Rule",
+        "body": "Tidak ada label kecil berhuruf kapital di atas judul. Kategori diletakkan di benda yang memang punya label, seperti tab map atau tab rekam jejak.",
+        "section": "typography"
+      },
+      {
+        "name": "The Balanced Heading Rule",
+        "body": "Judul memakai `text-wrap: balance`, paragraf memakai `text-wrap: pretty`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Stack Rule",
+        "body": "Map depan selalu punya dua lembar utuh di belakangnya (`.back--1` Map 2 naik 20px, `.back--2` Map 1 naik 40px), dan tiap tab menempel di lembarnya sendiri. Kedalaman dibaca dari tumpukan, bukan dari bayangan tebal.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Warm Shadow Rule",
+        "body": "Bayangan tidak pernah abu-abu atau hitam. Selalu emas tua transparan, dan tidak pernah berupa bayangan offset keras.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Round Signature Rule",
+        "body": "Potret Utsman selalu bundar dan selalu bercincin emas: 36px di nav, 0.92em di dalam judul, 40px di panel agen, 26px di tab kartu jalur, 112px di penutup, 32px di kaki. Satu-satunya pengecualian adalah foto alat di bagian data (persegi panjang 5:4, sudut 24px), karena itu foto benda, bukan tanda tangan.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** memakai krem (#FBF8F2) sebagai latar dan gradasi halus ke wash (#F6EFDD) untuk hero dan bagian berselang.",
+      "**Do** memakai Emas Tua (#8A6510) untuk tombol utama dan Teks Emas (#7A5B0E) untuk teks beraksen.",
+      "**Do** menampilkan potret Utsman bundar bercincin emas di nav, judul hero, panel agen, tab kartu jalur, dan penutup.",
+      "**Do** menunjukkan pekerjaan sebagai berkas: kutipan masuk, dokumen keluaran, stempel status, langkah kerja.",
+      "**Do** memberi label \"Contoh ilustrasi\" pada setiap skenario dengan nama dan angka buatan.",
+      "**Do** memakai tombol pil (999px) dengan tinggi minimal 42px untuk semua aksi.",
+      "**Do** memasang `data-wa` dan `data-track` pada setiap CTA segmen.",
+      "**Do** menulis dalam bahasa Indonesia dengan kalimat pendek, kata kerja aktif, dan sapaan \"Anda\". Utsman disebut sebagai orang ketiga (\"Utsman menyiapkan berkasnya\"); \"kami\" hanya untuk komitmen studio (pemasangan, perjanjian, biaya).",
+      "**Do** menjaga angka tetap tabular dan menulis jam dengan titik (08.12) serta rupiah lengkap (Rp 1.500.000)."
+    ],
+    "donts": [
+      "**Don't** memakai kotak chat, gradasi ungu, kisi bento, atau glyph ikon mengambang sebagai visual utama.",
+      "**Don't** menambah warna aksen kedua, termasuk hijau untuk status sukses.",
+      "**Don't** memakai Emas Arsip (#B98B1E) untuk teks kecil.",
+      "**Don't** menaruh label kecil berhuruf kapital di atas judul.",
+      "**Don't** memakai em dash dalam teks.",
+      "**Don't** memakai biru tua di tengah halaman.",
+      "**Don't** memakai bayangan abu-abu, hitam, atau offset keras.",
+      "**Don't** menampilkan potret Utsman dalam bingkai persegi.",
+      "**Don't** mengarang testimoni, angka hasil, atau logo klien. Rekam jejak hanya eudeka.id, Hummatech, dan Al-Hikmah PCV.",
+      "**Don't** memajang harga."
+    ]
+  }
+}

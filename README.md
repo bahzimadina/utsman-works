@@ -12,6 +12,7 @@ Landing page statik untuk **Utsman Agent (Solusi Klinik & Apotek)**: perangkat a
 - `og.html`: sumber gambar `og-image.png` (tangkapan 1200x630).
 - `DESIGN.md`: arah visual, warna, huruf, dan aturan menulis.
 - `robots.txt`, `sitemap.xml`: berkas perayapan dan SEO.
+- `utsman-id/`: situs baru **utsman.id** (kontainer Nginx sendiri), lihat `utsman-id/README.md`.
 - `Dockerfile`, `docker-compose.yml`, `nginx.conf`: konfigurasi kontainer Nginx statik pada jaringan `webnet`.
 
 ## Menjalankan di Server
