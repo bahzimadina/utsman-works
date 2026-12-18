@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://utsman.id/sitemap.xml
+Sitemap: https://utsman.id/blog/sitemap.xml
+Sitemap: https://utsman.id/cuan-via-produk-digital/sitemap.xml
